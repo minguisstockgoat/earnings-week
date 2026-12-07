@@ -3,712 +3,692 @@
     "name": "Nasdaq Earnings Calendar",
     "url": "https://www.nasdaq.com/market-activity/earnings"
   },
-  "updatedAt": "2026-11-30T02:18:06.436Z",
-  "rangeStart": "2026-11-30",
-  "rangeEnd": "2026-12-30",
+  "updatedAt": "2026-12-07T02:09:04.234Z",
+  "rangeStart": "2026-12-07",
+  "rangeEnd": "2027-01-06",
   "items": [
     {
-      "date": "2026-11-30",
-      "company": "Rubrik, Inc.",
-      "ticker": "RBRK",
+      "date": "2026-12-07",
+      "company": "Toll Brothers, Inc.",
+      "ticker": "TOL",
       "session": "장후",
-      "eps": "($0.38)",
-      "marketCap": "$22,382,659,600",
-      "marketCapValue": 22382659600,
+      "eps": "$4.88",
+      "marketCap": "$13,265,481,700",
+      "marketCapValue": 13265481700,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-11-30",
-      "company": "Chagee Holdings Limited",
-      "ticker": "CHA",
-      "session": "장전",
-      "eps": "$0.33",
-      "marketCap": "$2,054,520,960",
-      "marketCapValue": 2054520960,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "Nano Nuclear Energy Inc.",
-      "ticker": "NNE",
+      "date": "2026-12-07",
+      "company": "Oil-Dri Corporation Of America",
+      "ticker": "ODC",
       "session": "장후",
-      "eps": "($0.31)",
-      "marketCap": "$475,497,088",
-      "marketCapValue": 475497088,
+      "eps": "—",
+      "marketCap": "$989,335,550",
+      "marketCapValue": 989335550,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Hello Group Inc. ",
+      "ticker": "MOMO",
+      "session": "장전",
+      "eps": "—",
+      "marketCap": "$593,944,580",
+      "marketCapValue": 593944580,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "company": "Currenc Group Inc.",
       "ticker": "CURR",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$276,213,440",
-      "marketCapValue": 276213440,
+      "marketCap": "$251,511,424",
+      "marketCapValue": 251511424,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-11-30",
-      "company": "Apartment Investment and Management Company",
-      "ticker": "AIV",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$212,972,000",
-      "marketCapValue": 212972000,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "company": "High Templar Tech Limited",
       "ticker": "HTT",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$206,527,056",
-      "marketCapValue": 206527056,
+      "marketCap": "$217,396,912",
+      "marketCapValue": 217396912,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-11-30",
-      "company": "GDEV Inc.",
-      "ticker": "GDEV",
+      "date": "2026-12-07",
+      "company": "Apartment Investment and Management Company",
+      "ticker": "AIV",
       "session": "미정",
-      "eps": "$1.33",
-      "marketCap": "$147,926,480",
-      "marketCapValue": 147926480,
+      "eps": "—",
+      "marketCap": "$196,926,160",
+      "marketCapValue": 196926160,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "company": "Lotus Technology Inc.",
       "ticker": "LOT",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$131,307,376",
-      "marketCapValue": 131307376,
+      "marketCap": "$127,326,424",
+      "marketCapValue": 127326424,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
+      "company": "GDEV Inc.",
+      "ticker": "GDEV",
+      "session": "미정",
+      "eps": "$1.33",
+      "marketCap": "$127,053,424",
+      "marketCapValue": 127053424,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-07",
       "company": "CBAK Energy Technology Limited",
       "ticker": "CBAT",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$79,745,792",
-      "marketCapValue": 79745792,
+      "marketCap": "$90,418,752",
+      "marketCapValue": 90418752,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-11-30",
-      "company": "Heidmar Maritime Holdings Corp.",
-      "ticker": "HMR",
-      "session": "장전",
-      "eps": "$0.04",
-      "marketCap": "$71,380,320",
-      "marketCapValue": 71380320,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "Cango Inc.",
-      "ticker": "CANG",
-      "session": "장후",
-      "eps": "($0.35)",
-      "marketCap": "$57,840,972",
-      "marketCapValue": 57840972,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "Pyxis Tankers Inc.",
-      "ticker": "PXS",
-      "session": "장후",
-      "eps": "—",
-      "marketCap": "$50,245,432",
-      "marketCapValue": 50245432,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "B.O.S. Better Online Solutions",
-      "ticker": "BOSC",
-      "session": "장전",
-      "eps": "—",
-      "marketCap": "$30,851,370",
-      "marketCapValue": 30851370,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "Mobilicom Limited",
-      "ticker": "MOB",
-      "session": "장후",
-      "eps": "—",
-      "marketCap": "$16,985,302",
-      "marketCapValue": 16985302,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "company": "GD Culture Group Limited",
       "ticker": "GDC",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$3,083,164",
-      "marketCapValue": 3083164,
+      "marketCap": "$3,280,050",
+      "marketCapValue": 3280050,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "company": "IP Strategy Holdings, Inc.",
       "ticker": "IPST",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$1,434,144",
-      "marketCapValue": 1434144,
+      "marketCap": "$1,324,591",
+      "marketCapValue": 1324591,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-11-30",
-      "company": "Powerlaw Corp.",
-      "ticker": "PWRL",
-      "session": "장전",
-      "eps": "—",
-      "marketCap": "—",
-      "marketCapValue": 0,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "company": "BHP Group Limited",
       "ticker": "BHP",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$178,525,585,000",
-      "marketCapValue": 178525585000,
+      "marketCap": "$192,212,287,000",
+      "marketCapValue": 192212287000,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Marvell Technology, Inc.",
-      "ticker": "MRVL",
+      "date": "2026-12-08",
+      "company": "Synopsys, Inc.",
+      "ticker": "SNPS",
       "session": "장후",
-      "eps": "$0.79",
-      "marketCap": "$114,812,518,000",
-      "marketCapValue": 114812518000,
+      "eps": "$3.09",
+      "marketCap": "$81,627,628,000",
+      "marketCapValue": 81627628000,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Okta, Inc.",
-      "ticker": "OKTA",
-      "session": "장후",
-      "eps": "$0.43",
-      "marketCap": "$35,273,617,000",
-      "marketCapValue": 35273617000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "NetApp, Inc.",
-      "ticker": "NTAP",
-      "session": "장후",
-      "eps": "$2.14",
-      "marketCap": "$32,409,135,100",
-      "marketCapValue": 32409135100,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "Copart, Inc.",
-      "ticker": "CPRT",
+      "date": "2026-12-08",
+      "company": "AutoZone, Inc.",
+      "ticker": "AZO",
       "session": "장전",
-      "eps": "$0.40",
-      "marketCap": "$30,723,326,000",
-      "marketCapValue": 30723326000,
+      "eps": "$36.06",
+      "marketCap": "$50,803,556,000",
+      "marketCapValue": 50803556000,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Sunbelt Rentals Holdings, Inc.",
+      "ticker": "SUNB",
+      "session": "장전",
+      "eps": "$1.16",
+      "marketCap": "$34,682,499,000",
+      "marketCapValue": 34682499000,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Trip.com Group Limited",
-      "ticker": "TCOM",
+      "date": "2026-12-08",
+      "company": "Caseys General Stores, Inc.",
+      "ticker": "CASY",
       "session": "장후",
-      "eps": "$1.07",
-      "marketCap": "$25,742,350,300",
-      "marketCapValue": 25742350300,
-      "quarter": "Sep/2026"
+      "eps": "$5.78",
+      "marketCap": "$26,263,525,400",
+      "marketCapValue": 26263525400,
+      "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "MongoDB, Inc.",
-      "ticker": "MDB",
-      "session": "장후",
+      "date": "2026-12-08",
+      "company": "SailPoint, Inc.",
+      "ticker": "SAIL",
+      "session": "장전",
       "eps": "$0.08",
-      "marketCap": "$25,256,828,900",
-      "marketCapValue": 25256828900,
+      "marketCap": "$15,677,233,200",
+      "marketCapValue": 15677233200,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Credo Technology Group Holding Ltd",
-      "ticker": "CRDO",
+      "date": "2026-12-08",
+      "company": "GameStop Corporation",
+      "ticker": "GME",
+      "session": "미정",
+      "eps": "$0.20",
+      "marketCap": "$12,829,460,500",
+      "marketCapValue": 12829460500,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "lululemon athletica inc.",
+      "ticker": "LULU",
       "session": "장후",
-      "eps": "$1.03",
-      "marketCap": "$20,072,325,100",
-      "marketCapValue": 20072325100,
+      "eps": "$0.98",
+      "marketCap": "$10,890,972,200",
+      "marketCapValue": 10890972200,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "HealthEquity, Inc.",
-      "ticker": "HQY",
+      "date": "2026-12-08",
+      "company": "Navan, Inc.",
+      "ticker": "NAVN",
       "session": "장후",
-      "eps": "$0.96",
-      "marketCap": "$8,096,173,100",
-      "marketCapValue": 8096173100,
+      "eps": "($0.01)",
+      "marketCap": "$7,859,188,700",
+      "marketCapValue": 7859188700,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "GitLab Inc.",
-      "ticker": "GTLB",
-      "session": "장후",
-      "eps": "($0.09)",
-      "marketCap": "$7,525,322,200",
-      "marketCapValue": 7525322200,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "NIO Inc.",
-      "ticker": "NIO",
+      "date": "2026-12-08",
+      "company": "Core & Main, Inc.",
+      "ticker": "CNM",
       "session": "장전",
-      "eps": "($0.03)",
-      "marketCap": "$6,740,244,500",
-      "marketCapValue": 6740244500,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "Box, Inc.",
-      "ticker": "BOX",
-      "session": "장후",
-      "eps": "$0.09",
-      "marketCap": "$6,361,999,900",
-      "marketCapValue": 6361999900,
+      "eps": "$0.86",
+      "marketCap": "$7,855,974,400",
+      "marketCapValue": 7855974400,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "nCino, Inc.",
-      "ticker": "NCNO",
-      "session": "장후",
-      "eps": "$0.16",
-      "marketCap": "$2,282,843,900",
-      "marketCapValue": 2282843900,
+      "date": "2026-12-08",
+      "company": "Ollie's Bargain Outlet Holdings, Inc.",
+      "ticker": "OLLI",
+      "session": "장전",
+      "eps": "$0.77",
+      "marketCap": "$5,541,650,400",
+      "marketCapValue": 5541650400,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Asana, Inc.",
-      "ticker": "ASAN",
+      "date": "2026-12-08",
+      "company": "AeroVironment, Inc.",
+      "ticker": "AVAV",
       "session": "장후",
-      "eps": "($0.17)",
-      "marketCap": "$2,227,879,170",
-      "marketCapValue": 2227879170,
+      "eps": "$0.46",
+      "marketCap": "$5,522,177,500",
+      "marketCapValue": 5522177500,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Vestis Corporation",
-      "ticker": "VSTS",
+      "date": "2026-12-08",
+      "company": "Braze, Inc.",
+      "ticker": "BRZE",
+      "session": "장후",
+      "eps": "($0.22)",
+      "marketCap": "$5,294,170,100",
+      "marketCapValue": 5294170100,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Academy Sports and Outdoors, Inc.",
+      "ticker": "ASO",
+      "session": "장전",
+      "eps": "$1.22",
+      "marketCap": "$4,065,438,460",
+      "marketCapValue": 4065438460,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Korn Ferry ",
+      "ticker": "KFY",
+      "session": "장전",
+      "eps": "$1.36",
+      "marketCap": "$3,940,240,130",
+      "marketCapValue": 3940240130,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Thor Industries, Inc.",
+      "ticker": "THO",
       "session": "장전",
       "eps": "$0.17",
-      "marketCap": "$1,948,039,940",
-      "marketCapValue": 1948039940,
-      "quarter": "Sep/2026"
+      "marketCap": "$3,767,381,760",
+      "marketCapValue": 3767381760,
+      "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
+      "company": "Brady Corporation",
+      "ticker": "BRC",
+      "session": "장전",
+      "eps": "—",
+      "marketCap": "$3,514,158,080",
+      "marketCapValue": 3514158080,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "United Natural Foods, Inc.",
+      "ticker": "UNFI",
+      "session": "장전",
+      "eps": "$0.67",
+      "marketCap": "$2,954,491,390",
+      "marketCapValue": 2954491390,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "John Wiley & Sons, Inc.",
+      "ticker": "WLY",
+      "session": "장전",
+      "eps": "$1.24",
+      "marketCap": "$2,374,720,770",
+      "marketCapValue": 2374720770,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "John Wiley & Sons, Inc.",
+      "ticker": "WLYB",
+      "session": "장전",
+      "eps": "—",
+      "marketCap": "$2,374,720,770",
+      "marketCapValue": 2374720770,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
       "company": "Driven Brands Holdings Inc.",
       "ticker": "DRVN",
       "session": "미정",
       "eps": "$0.27",
-      "marketCap": "$1,905,516,930",
-      "marketCapValue": 1905516930,
+      "marketCap": "$1,806,529,020",
+      "marketCapValue": 1806529020,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Village Super Market, Inc.",
-      "ticker": "VLGEA",
+      "date": "2026-12-08",
+      "company": "G-III Apparel Group, LTD.",
+      "ticker": "GIII",
+      "session": "장전",
+      "eps": "$1.42",
+      "marketCap": "$1,291,869,180",
+      "marketCapValue": 1291869180,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Yext, Inc.",
+      "ticker": "YEXT",
+      "session": "장전",
+      "eps": "$0.12",
+      "marketCap": "$737,177,730",
+      "marketCapValue": 737177730,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Petco Health and Wellness Company, Inc.",
+      "ticker": "WOOF",
+      "session": "장후",
+      "eps": "$0",
+      "marketCap": "$701,727,420",
+      "marketCapValue": 701727420,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Mama's Creations, Inc.",
+      "ticker": "MAMA",
+      "session": "장후",
+      "eps": "$0.06",
+      "marketCap": "$537,952,640",
+      "marketCapValue": 537952640,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Arqit Quantum Inc.",
+      "ticker": "ARQQ",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$588,255,420",
-      "marketCapValue": 588255420,
-      "quarter": "Oct/2026"
+      "marketCap": "$453,332,800",
+      "marketCapValue": 453332800,
+      "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Ooma, Inc.",
-      "ticker": "OOMA",
+      "date": "2026-12-08",
+      "company": "Barnes & Noble Education, Inc",
+      "ticker": "BNED",
       "session": "장후",
-      "eps": "$0.21",
-      "marketCap": "$487,416,000",
-      "marketCapValue": 487416000,
+      "eps": "$0.82",
+      "marketCap": "$444,751,680",
+      "marketCapValue": 444751680,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Citi Trends, Inc.",
-      "ticker": "CTRN",
+      "date": "2026-12-08",
+      "company": "Gloo Holdings, Inc.",
+      "ticker": "GLOO",
+      "session": "장후",
+      "eps": "($0.12)",
+      "marketCap": "$264,524,704",
+      "marketCapValue": 264524704,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Gencor Industries Inc.",
+      "ticker": "GENC",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$251,672,736",
+      "marketCapValue": 251672736,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Designer Brands Inc.",
+      "ticker": "DBI",
       "session": "장전",
-      "eps": "—",
-      "marketCap": "$354,593,280",
-      "marketCapValue": 354593280,
+      "eps": "$0.27",
+      "marketCap": "$225,454,208",
+      "marketCapValue": 225454208,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Cerence Inc.",
-      "ticker": "CRNC",
-      "session": "장후",
-      "eps": "$0.03",
-      "marketCap": "$288,569,024",
-      "marketCapValue": 288569024,
+      "date": "2026-12-08",
+      "company": "Energy Services of America Corporation",
+      "ticker": "ESOA",
+      "session": "미정",
+      "eps": "$0.21",
+      "marketCap": "$160,468,960",
+      "marketCapValue": 160468960,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "RGC Resources Inc.",
-      "ticker": "RGCO",
-      "session": "장후",
-      "eps": "—",
-      "marketCap": "$225,166,608",
-      "marketCapValue": 225166608,
-      "quarter": "Sep/2026"
+      "date": "2026-12-08",
+      "company": "Vince Holding Corp.",
+      "ticker": "VNCE",
+      "session": "미정",
+      "eps": "$0.36",
+      "marketCap": "$143,557,264",
+      "marketCapValue": 143557264,
+      "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "company": "ZenaTech, Inc.",
       "ticker": "ZENA",
       "session": "미정",
       "eps": "($0.18)",
-      "marketCap": "$94,262,584",
-      "marketCapValue": 94262584,
+      "marketCap": "$92,271,120",
+      "marketCapValue": 92271120,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Anavex Life Sciences Corp.",
-      "ticker": "AVXL",
-      "session": "미정",
-      "eps": "($0.11)",
-      "marketCap": "$81,730,808",
-      "marketCapValue": 81730808,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "company": "Here Group Limited",
       "ticker": "HERE",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$80,907,048",
-      "marketCapValue": 80907048,
+      "marketCap": "$82,994,976",
+      "marketCapValue": 82994976,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Aimei Health Technology Co., Ltd",
-      "ticker": "AFJK",
+      "date": "2026-12-08",
+      "company": "Anavex Life Sciences Corp.",
+      "ticker": "AVXL",
       "session": "미정",
-      "eps": "—",
-      "marketCap": "$73,260,000",
-      "marketCapValue": 73260000,
+      "eps": "($0.11)",
+      "marketCap": "$80,210,576",
+      "marketCapValue": 80210576,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Jiayin Group Inc.",
-      "ticker": "JFIN",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$64,365,344",
-      "marketCapValue": 64365344,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "company": "Endava plc",
       "ticker": "DAVA",
       "session": "미정",
       "eps": "$0.03",
-      "marketCap": "$62,476,744",
-      "marketCapValue": 62476744,
+      "marketCap": "$76,601,920",
+      "marketCapValue": 76601920,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Amber International Holding Limited",
-      "ticker": "AMBR",
-      "session": "장전",
+      "date": "2026-12-08",
+      "company": "Aimei Health Technology Co., Ltd",
+      "ticker": "AFJK",
+      "session": "미정",
       "eps": "—",
-      "marketCap": "$60,741,544",
-      "marketCapValue": 60741544,
+      "marketCap": "$72,000,000",
+      "marketCapValue": 72000000,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "company": "Vertical Aerospace Ltd.",
       "ticker": "EVTL",
       "session": "미정",
       "eps": "($0.29)",
-      "marketCap": "$49,284,684",
-      "marketCapValue": 49284684,
+      "marketCap": "$58,094,108",
+      "marketCapValue": 58094108,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-01",
-      "company": "Performance Shipping Inc.",
-      "ticker": "PSHG",
+      "date": "2026-12-08",
+      "company": "Antalpha Platform Holding Company",
+      "ticker": "ANTA",
+      "session": "장전",
+      "eps": "$0.09",
+      "marketCap": "$45,496,000",
+      "marketCapValue": 45496000,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Veru Inc.",
+      "ticker": "VERU",
+      "session": "장전",
+      "eps": "($0.34)",
+      "marketCap": "$34,953,156",
+      "marketCapValue": 34953156,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "17 Education & Technology Group Inc.",
+      "ticker": "YQ",
       "session": "미정",
-      "eps": "—",
-      "marketCap": "$22,376,624",
-      "marketCapValue": 22376624,
+      "eps": "($0.15)",
+      "marketCap": "$29,853,142",
+      "marketCapValue": 29853142,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "company": "Yiren Digital Ltd.",
       "ticker": "YRD",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$21,880,864",
-      "marketCapValue": 21880864,
+      "marketCap": "$28,556,234",
+      "marketCapValue": 28556234,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "Salesforce, Inc.",
-      "ticker": "CRM",
+      "date": "2026-12-08",
+      "company": "MIND Technology, Inc.",
+      "ticker": "MIND",
       "session": "장후",
-      "eps": "$2.41",
-      "marketCap": "$162,303,836,000",
-      "marketCapValue": 162303836000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Bank Of Montreal",
-      "ticker": "BMO",
-      "session": "장전",
-      "eps": "$2.69",
-      "marketCap": "$110,999,085,000",
-      "marketCapValue": 110999085000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Bank of Nova Scotia (The)",
-      "ticker": "BNS",
-      "session": "장전",
-      "eps": "$1.54",
-      "marketCap": "$103,520,068,000",
-      "marketCapValue": 103520068000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Snowflake Inc.",
-      "ticker": "SNOW",
-      "session": "장후",
-      "eps": "($0.32)",
-      "marketCap": "$94,451,614,000",
-      "marketCapValue": 94451614000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Five Below, Inc.",
-      "ticker": "FIVE",
-      "session": "장후",
-      "eps": "$1.17",
-      "marketCap": "$12,006,734,800",
-      "marketCapValue": 12006734800,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Netskope, Inc.",
-      "ticker": "NTSK",
-      "session": "장후",
-      "eps": "($0.21)",
-      "marketCap": "$10,803,059,700",
-      "marketCapValue": 10803059700,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Donaldson Company, Inc.",
-      "ticker": "DCI",
-      "session": "장전",
-      "eps": "$0.97",
-      "marketCap": "$9,644,881,900",
-      "marketCapValue": 9644881900,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "The Descartes Systems Group Inc.",
-      "ticker": "DSGX",
-      "session": "장후",
-      "eps": "$0.61",
-      "marketCap": "$7,895,633,900",
-      "marketCapValue": 7895633900,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "VinFast Auto Ltd.",
-      "ticker": "VFS",
-      "session": "장전",
       "eps": "—",
-      "marketCap": "$6,574,096,400",
-      "marketCapValue": 6574096400,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Macy's Inc",
-      "ticker": "M",
-      "session": "장전",
-      "eps": "($0.16)",
-      "marketCap": "$6,299,580,900",
-      "marketCapValue": 6299580900,
+      "marketCap": "$25,631,136",
+      "marketCapValue": 25631136,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "Signet Jewelers Limited",
-      "ticker": "SIG",
-      "session": "장전",
-      "eps": "$0.84",
-      "marketCap": "$3,998,404,350",
-      "marketCapValue": 3998404350,
+      "date": "2026-12-08",
+      "company": "Alzamend Neuro, Inc.",
+      "ticker": "ALZN",
+      "session": "미정",
+      "eps": "($0.23)",
+      "marketCap": "$5,115,266",
+      "marketCapValue": 5115266,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "American Eagle Outfitters, Inc.",
-      "ticker": "AEO",
-      "session": "장후",
-      "eps": "$0.49",
-      "marketCap": "$3,720,128,000",
-      "marketCapValue": 3720128000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Kenon Holdings Ltd.",
-      "ticker": "KEN",
+      "date": "2026-12-08",
+      "company": "Freight Technologies, Inc.",
+      "ticker": "FRGT",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$2,822,711,810",
-      "marketCapValue": 2822711810,
+      "marketCap": "$830,621",
+      "marketCapValue": 830621,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "Blue Bird Corporation",
-      "ticker": "BLBD",
+      "date": "2026-12-09",
+      "company": "Broadcom Inc.",
+      "ticker": "AVGO",
       "session": "장후",
-      "eps": "$1.33",
-      "marketCap": "$1,774,557,180",
-      "marketCapValue": 1774557180,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Cracker Barrel Old Country Store, Inc.",
-      "ticker": "CBRL",
-      "session": "장전",
-      "eps": "$0",
-      "marketCap": "$1,684,255,620",
-      "marketCapValue": 1684255620,
+      "eps": "$3.45",
+      "marketCap": "$1,642,510,550,000",
+      "marketCapValue": 1642510550000,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "C3.ai, Inc.",
-      "ticker": "AI",
+      "date": "2026-12-09",
+      "company": "Adobe Inc.",
+      "ticker": "ADBE",
       "session": "장후",
-      "eps": "($0.58)",
-      "marketCap": "$1,607,798,530",
-      "marketCapValue": 1607798530,
-      "quarter": "Oct/2026"
+      "eps": "$5.11",
+      "marketCap": "$84,771,652,000",
+      "marketCapValue": 84771652000,
+      "quarter": "Nov/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "Sprinklr, Inc.",
-      "ticker": "CXM",
+      "date": "2026-12-09",
+      "company": "Chewy, Inc.",
+      "ticker": "CHWY",
       "session": "장전",
-      "eps": "$0.05",
-      "marketCap": "$1,595,017,090",
-      "marketCapValue": 1595017090,
+      "eps": "$0.19",
+      "marketCap": "$8,211,373,600",
+      "marketCapValue": 8211373600,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
+      "company": "The Campbell's Company",
+      "ticker": "CPB",
+      "session": "장전",
+      "eps": "$0.44",
+      "marketCap": "$7,044,303,400",
+      "marketCapValue": 7044303400,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Vail Resorts, Inc.",
+      "ticker": "MTN",
+      "session": "장후",
+      "eps": "($5.42)",
+      "marketCap": "$4,857,586,700",
+      "marketCapValue": 4857586700,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Photronics, Inc.",
+      "ticker": "PLAB",
+      "session": "장전",
+      "eps": "$0.47",
+      "marketCap": "$1,643,661,060",
+      "marketCapValue": 1643661060,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Versa Bancorp",
+      "ticker": "VRSA",
+      "session": "미정",
+      "eps": "$0.35",
+      "marketCap": "$1,348,998,400",
+      "marketCapValue": 1348998400,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Daktronics, Inc.",
+      "ticker": "DAKT",
+      "session": "장후",
+      "eps": "$0.31",
+      "marketCap": "$915,684,030",
+      "marketCapValue": 915684030,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-09",
       "company": "newcleo plc",
       "ticker": "NWCL",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$793,928,580",
-      "marketCapValue": 793928580,
+      "marketCap": "$799,559,230",
+      "marketCapValue": 799559230,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "Phreesia, Inc.",
-      "ticker": "PHR",
+      "date": "2026-12-09",
+      "company": "Frequency Electronics, Inc.",
+      "ticker": "FEIM",
       "session": "장후",
-      "eps": "$0.13",
-      "marketCap": "$750,437,700",
-      "marketCapValue": 750437700,
+      "eps": "—",
+      "marketCap": "$716,981,060",
+      "marketCapValue": 716981060,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "Yuanbao Inc.",
-      "ticker": "YB",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$502,274,176",
-      "marketCapValue": 502274176,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Waterdrop Inc.",
-      "ticker": "WDH",
+      "date": "2026-12-09",
+      "company": "Cognyte Software Ltd.",
+      "ticker": "CGNT",
       "session": "장전",
-      "eps": "—",
-      "marketCap": "$366,488,000",
-      "marketCapValue": 366488000,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Methode Electronics, Inc.",
-      "ticker": "MEI",
-      "session": "미정",
-      "eps": "($0.32)",
-      "marketCap": "$363,579,552",
-      "marketCapValue": 363579552,
+      "eps": "$0.05",
+      "marketCap": "$602,288,130",
+      "marketCapValue": 602288130,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
+      "company": "Oxford Industries, Inc.",
+      "ticker": "OXM",
+      "session": "장후",
+      "eps": "($1.30)",
+      "marketCap": "$359,328,800",
+      "marketCapValue": 359328800,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-09",
       "company": "CN Healthy Food Tech Group Corp.",
       "ticker": "UCFI",
       "session": "미정",
@@ -718,157 +698,257 @@
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "American Outdoor Brands, Inc.",
-      "ticker": "AOUT",
-      "session": "장후",
-      "eps": "$0.38",
-      "marketCap": "$226,803,408",
-      "marketCapValue": 226803408,
+      "date": "2026-12-09",
+      "company": "J. Jill, Inc.",
+      "ticker": "JILL",
+      "session": "장전",
+      "eps": "$0.59",
+      "marketCap": "$287,747,232",
+      "marketCapValue": 287747232,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "So-Young International Inc.",
-      "ticker": "SY",
-      "session": "장전",
-      "eps": "—",
-      "marketCap": "$172,519,728",
-      "marketCapValue": 172519728,
+      "date": "2026-12-09",
+      "company": "Jack In The Box Inc.",
+      "ticker": "JACK",
+      "session": "장후",
+      "eps": "$0.44",
+      "marketCap": "$273,113,664",
+      "marketCapValue": 273113664,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "Tilly's, Inc.",
-      "ticker": "TLYS",
+      "date": "2026-12-09",
+      "company": "Amtech Systems, Inc.",
+      "ticker": "ASYS",
       "session": "장후",
-      "eps": "$0.09",
-      "marketCap": "$122,043,184",
-      "marketCapValue": 122043184,
+      "eps": "$0.12",
+      "marketCap": "$231,282,016",
+      "marketCapValue": 231282016,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Perma-Pipe International Holdings, Inc.",
+      "ticker": "PPIH",
+      "session": "장전",
+      "eps": "—",
+      "marketCap": "$228,235,728",
+      "marketCapValue": 228235728,
       "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
+      "company": "Electrovaya Inc.",
+      "ticker": "ELVA",
+      "session": "미정",
+      "eps": "$0",
+      "marketCap": "$208,419,232",
+      "marketCapValue": 208419232,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "EHang Holdings Limited",
+      "ticker": "EH",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$179,753,504",
+      "marketCapValue": 179753504,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "U.S. Gold Corp.",
+      "ticker": "USAU",
+      "session": "미정",
+      "eps": "($0.42)",
+      "marketCap": "$142,807,648",
+      "marketCapValue": 142807648,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-09",
       "company": "China Automotive Systems, Inc.",
       "ticker": "CAAS",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$117,665,736",
-      "marketCapValue": 117665736,
+      "marketCap": "$125,510,120",
+      "marketCapValue": 125510120,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "Hennessy Advisors, Inc.",
-      "ticker": "HNNA",
+      "date": "2026-12-09",
+      "company": "Kewaunee Scientific Corporation",
+      "ticker": "KEQU",
+      "session": "장후",
+      "eps": "—",
+      "marketCap": "$98,789,240",
+      "marketCapValue": 98789240,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Nutriband Inc.",
+      "ticker": "NTRB",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$79,439,320",
-      "marketCapValue": 79439320,
-      "quarter": "Sep/2026"
+      "marketCap": "$61,507,756",
+      "marketCapValue": 61507756,
+      "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
+      "company": "Sportsman's Warehouse Holdings, Inc.",
+      "ticker": "SPWH",
+      "session": "장후",
+      "eps": "$0.12",
+      "marketCap": "$55,189,464",
+      "marketCapValue": 55189464,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-09",
       "company": "LightInTheBox Holding Co., Ltd.",
       "ticker": "LITB",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$52,472,708",
-      "marketCapValue": 52472708,
+      "marketCap": "$50,894,584",
+      "marketCapValue": 50894584,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
+      "company": "Scienjoy Holding Corporation",
+      "ticker": "SJ",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$46,709,044",
+      "marketCapValue": 46709044,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Culp, Inc.",
+      "ticker": "CULP",
+      "session": "미정",
+      "eps": "($0.02)",
+      "marketCap": "$41,644,508",
+      "marketCapValue": 41644508,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "DLH Holdings Corp.",
+      "ticker": "DLHC",
+      "session": "장후",
+      "eps": "($0.28)",
+      "marketCap": "$41,160,220",
+      "marketCapValue": 41160220,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-09",
       "company": "ATA Creativity Global",
       "ticker": "AACG",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$28,275,640",
-      "marketCapValue": 28275640,
+      "marketCap": "$31,959,004",
+      "marketCapValue": 31959004,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "company": "Borealis Foods Inc.",
       "ticker": "BRLS",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$17,597,764",
-      "marketCapValue": 17597764,
+      "marketCap": "$18,458,444",
+      "marketCapValue": 18458444,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "Pineapple Financial Inc.",
-      "ticker": "PTIV",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$13,183,983",
-      "marketCapValue": 13183983,
-      "quarter": "Aug/2026"
+      "date": "2026-12-09",
+      "company": "Skillsoft Corp.",
+      "ticker": "SKIL",
+      "session": "장후",
+      "eps": "$1.11",
+      "marketCap": "$15,015,733",
+      "marketCapValue": 15015733,
+      "quarter": "Oct/2026"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
+      "company": "OptiPhi Computing Ltd.",
+      "ticker": "OPHI",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$13,121,096",
+      "marketCapValue": 13121096,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-09",
       "company": "Clean Energy Technologies, Inc.",
       "ticker": "CETY",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$11,071,156",
-      "marketCapValue": 11071156,
+      "marketCap": "$10,097,868",
+      "marketCapValue": 10097868,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "Castor Maritime Inc.",
-      "ticker": "CTRM",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$10,048,848",
-      "marketCapValue": 10048848,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "company": "Reborn Coffee, Inc.",
       "ticker": "REBN",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$7,634,842",
-      "marketCapValue": 7634842,
+      "marketCap": "$7,504,247",
+      "marketCapValue": 7504247,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
+      "company": "Alarum Technologies Ltd.",
+      "ticker": "ALAR",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$6,163,625",
+      "marketCapValue": 6163625,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Eocene Ltd.",
+      "ticker": "EOCN",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$2,291,443",
+      "marketCapValue": 2291443,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-09",
       "company": "Endovia Health Sciences, Inc.",
       "ticker": "EDVA",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$1,949,153",
-      "marketCapValue": 1949153,
+      "marketCap": "$1,621,695",
+      "marketCapValue": 1621695,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "company": "BioRestorative Therapies, Inc.",
       "ticker": "BRTX",
       "session": "미정",
       "eps": "($2.60)",
-      "marketCap": "$1,519,241",
-      "marketCapValue": 1519241,
+      "marketCap": "$1,615,920",
+      "marketCapValue": 1615920,
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-02",
-      "company": "Stratum Holdings Corp.",
-      "ticker": "SRTM",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$183,083",
-      "marketCapValue": 183083,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "company": "American Exceptionalism Acquisition Corp. A",
       "ticker": "AEXA",
       "session": "미정",
@@ -878,1223 +958,13 @@
       "quarter": "Sep/2026"
     },
     {
-      "date": "2026-12-03",
-      "company": "Royal Bank Of Canada",
-      "ticker": "RY",
-      "session": "장전",
-      "eps": "$2.94",
-      "marketCap": "$261,089,018,000",
-      "marketCapValue": 261089018000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Toronto Dominion Bank (The)",
-      "ticker": "TD",
-      "session": "장전",
-      "eps": "$1.76",
-      "marketCap": "$189,786,276,000",
-      "marketCapValue": 189786276000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Canadian Imperial Bank of Commerce",
-      "ticker": "CM",
-      "session": "장전",
-      "eps": "$1.72",
-      "marketCap": "$95,048,344,000",
-      "marketCapValue": 95048344000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Veeva Systems Inc.",
-      "ticker": "VEEV",
-      "session": "장후",
-      "eps": "$1.68",
-      "marketCap": "$44,023,017,000",
-      "marketCapValue": 44023017000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Kroger Company (The)",
-      "ticker": "KR",
-      "session": "장전",
-      "eps": "$1.17",
-      "marketCap": "$41,240,809,000",
-      "marketCapValue": 41240809000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Dollar General Corporation",
-      "ticker": "DG",
-      "session": "장전",
-      "eps": "$1.40",
-      "marketCap": "$30,725,300,200",
-      "marketCapValue": 30725300200,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Ulta Beauty, Inc.",
-      "ticker": "ULTA",
-      "session": "장후",
-      "eps": "$5.64",
-      "marketCap": "$27,477,661,700",
-      "marketCapValue": 27477661700,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Samsara Inc.",
-      "ticker": "IOT",
-      "session": "장후",
-      "eps": "$0.03",
-      "marketCap": "$22,756,618,200",
-      "marketCapValue": 22756618200,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "DocuSign, Inc.",
-      "ticker": "DOCU",
-      "session": "장후",
-      "eps": "$0.53",
-      "marketCap": "$15,092,373,500",
-      "marketCapValue": 15092373500,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Brown Forman Corporation",
-      "ticker": "BF.A",
-      "session": "장전",
-      "eps": "—",
-      "marketCap": "$13,949,473,800",
-      "marketCapValue": 13949473800,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Brown Forman Corporation",
-      "ticker": "BF.B",
-      "session": "장전",
-      "eps": "$0.46",
-      "marketCap": "$13,949,473,800",
-      "marketCapValue": 13949473800,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Hormel Foods Corporation",
-      "ticker": "HRL",
-      "session": "장전",
-      "eps": "$0.38",
-      "marketCap": "$12,707,600,400",
-      "marketCapValue": 12707600400,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Guidewire Software, Inc.",
-      "ticker": "GWRE",
-      "session": "장후",
-      "eps": "$0.36",
-      "marketCap": "$12,268,253,200",
-      "marketCapValue": 12268253200,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "The Cooper Companies, Inc. ",
-      "ticker": "COO",
-      "session": "장후",
-      "eps": "$1.07",
-      "marketCap": "$11,844,772,900",
-      "marketCapValue": 11844772900,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "SentinelOne, Inc.",
-      "ticker": "S",
-      "session": "장후",
-      "eps": "($0.11)",
-      "marketCap": "$8,384,503,300",
-      "marketCapValue": 8384503300,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "ServiceTitan, Inc.",
-      "ticker": "TTAN",
-      "session": "장후",
-      "eps": "($0.20)",
-      "marketCap": "$7,407,770,100",
-      "marketCapValue": 7407770100,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Victorias Secret & Co.",
-      "ticker": "VSXY",
-      "session": "장전",
-      "eps": "$0.04",
-      "marketCap": "$7,301,600,300",
-      "marketCapValue": 7301600300,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "UiPath, Inc.",
-      "ticker": "PATH",
-      "session": "장후",
-      "eps": "$0.10",
-      "marketCap": "$6,472,750,100",
-      "marketCapValue": 6472750100,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Science Applications International Corporation",
-      "ticker": "SAIC",
-      "session": "장전",
-      "eps": "$2.33",
-      "marketCap": "$6,217,609,200",
-      "marketCapValue": 6217609200,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "PVH Corp.",
-      "ticker": "PVH",
-      "session": "장전",
-      "eps": "$2.60",
-      "marketCap": "$4,472,601,600",
-      "marketCapValue": 4472601600,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "BRP Inc.",
-      "ticker": "DOO",
-      "session": "장전",
-      "eps": "$0.56",
-      "marketCap": "$4,407,640,100",
-      "marketCapValue": 4407640100,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Argan, Inc.",
-      "ticker": "AGX",
-      "session": "장후",
-      "eps": "$3.39",
-      "marketCap": "$3,972,970,750",
-      "marketCapValue": 3972970750,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "John Wiley & Sons, Inc.",
-      "ticker": "WLY",
-      "session": "미정",
-      "eps": "$1.24",
-      "marketCap": "$2,385,888,770",
-      "marketCapValue": 2385888770,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "John Wiley & Sons, Inc.",
-      "ticker": "WLYB",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$2,385,888,770",
-      "marketCapValue": 2385888770,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "IDT Corporation",
-      "ticker": "IDT",
-      "session": "장후",
-      "eps": "$0.94",
-      "marketCap": "$1,800,627,200",
-      "marketCapValue": 1800627200,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Wealthfront Corporation",
-      "ticker": "WLTH",
-      "session": "장후",
-      "eps": "$0.09",
-      "marketCap": "$1,497,732,100",
-      "marketCapValue": 1497732100,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Hub Group, Inc.",
-      "ticker": "HUBG",
-      "session": "미정",
-      "eps": "$0.26",
-      "marketCap": "$1,423,653,760",
-      "marketCapValue": 1423653760,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "PagerDuty, Inc.",
-      "ticker": "PD",
-      "session": "장후",
-      "eps": "$0.19",
-      "marketCap": "$1,189,972,610",
-      "marketCapValue": 1189972610,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "REX American Resources Corporation",
-      "ticker": "REX",
-      "session": "장전",
-      "eps": "—",
-      "marketCap": "$1,119,346,050",
-      "marketCapValue": 1119346050,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Smith & Wesson Brands, Inc.",
-      "ticker": "SWBI",
-      "session": "장후",
-      "eps": "—",
-      "marketCap": "$790,277,950",
-      "marketCapValue": 790277950,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Achieve Life Sciences, Inc. ",
-      "ticker": "QUIT",
-      "session": "미정",
-      "eps": "($0.19)",
-      "marketCap": "$669,009,470",
-      "marketCapValue": 669009470,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Hovnanian Enterprises Inc",
-      "ticker": "HOV",
-      "session": "장전",
-      "eps": "—",
-      "marketCap": "$571,315,070",
-      "marketCapValue": 571315070,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Caleres, Inc.",
-      "ticker": "CAL",
-      "session": "장전",
-      "eps": "$0.60",
-      "marketCap": "$408,193,888",
-      "marketCapValue": 408193888,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Canadian Solar Inc.",
-      "ticker": "CSIQ",
-      "session": "장전",
-      "eps": "($1.05)",
-      "marketCap": "$369,262,048",
-      "marketCapValue": 369262048,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Build-A-Bear Workshop, Inc.",
-      "ticker": "BBW",
-      "session": "장전",
-      "eps": "$0.42",
-      "marketCap": "$342,600,704",
-      "marketCapValue": 342600704,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Genesco Inc.",
-      "ticker": "GCO",
-      "session": "장전",
-      "eps": "$0.88",
-      "marketCap": "$328,391,616",
-      "marketCapValue": 328391616,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Lands' End, Inc.",
-      "ticker": "LE",
-      "session": "장전",
-      "eps": "$0.09",
-      "marketCap": "$259,693,120",
-      "marketCapValue": 259693120,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "ChargePoint Holdings, Inc.",
-      "ticker": "CHPT",
-      "session": "장후",
-      "eps": "($0.99)",
-      "marketCap": "$235,477,344",
-      "marketCapValue": 235477344,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Torrid Holdings Inc.",
-      "ticker": "CURV",
-      "session": "장후",
-      "eps": "$0.01",
-      "marketCap": "$223,371,536",
-      "marketCapValue": 223371536,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Zumiez Inc.",
-      "ticker": "ZUMZ",
-      "session": "장후",
-      "eps": "$0.07",
-      "marketCap": "$213,248,832",
-      "marketCapValue": 213248832,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Intchains Group Limited",
-      "ticker": "ICG",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$155,809,952",
-      "marketCapValue": 155809952,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Huckleberry.ai, Inc.",
-      "ticker": "HUCK",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$142,519,568",
-      "marketCapValue": 142519568,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Burning Rock Biotech Limited",
-      "ticker": "BNR",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$139,844,512",
-      "marketCapValue": 139844512,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "DouYu International Holdings Limited",
-      "ticker": "DOYU",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$101,400,968",
-      "marketCapValue": 101400968,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "DSC Holdings Ltd.",
-      "ticker": "DSC",
-      "session": "장전",
-      "eps": "($0.11)",
-      "marketCap": "$100,144,984",
-      "marketCapValue": 100144984,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "LexinFintech Holdings Ltd.",
-      "ticker": "LX",
-      "session": "장후",
-      "eps": "—",
-      "marketCap": "$77,961,328",
-      "marketCapValue": 77961328,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Sportsman's Warehouse Holdings, Inc.",
-      "ticker": "SPWH",
-      "session": "미정",
-      "eps": "$0.12",
-      "marketCap": "$50,101,076",
-      "marketCapValue": 50101076,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "TechPrecision Corporation",
-      "ticker": "TPCS",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$48,842,320",
-      "marketCapValue": 48842320,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "MoneyHero Limited",
-      "ticker": "MNY",
-      "session": "장전",
-      "eps": "$0",
-      "marketCap": "$22,660,940",
-      "marketCapValue": 22660940,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Destination XL Group, Inc.",
-      "ticker": "DXLG",
-      "session": "장전",
-      "eps": "—",
-      "marketCap": "$22,271,096",
-      "marketCapValue": 22271096,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Blaize Holdings, Inc.",
-      "ticker": "BZAI",
-      "session": "미정",
-      "eps": "($0.17)",
-      "marketCap": "$21,316,972",
-      "marketCapValue": 21316972,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Shuttle Pharmaceuticals Holdings, Inc.",
-      "ticker": "SHPH",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$19,053,544",
-      "marketCapValue": 19053544,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "PermRock Royalty Trust",
-      "ticker": "PRT",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$11,439,438",
-      "marketCapValue": 11439438,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Datasea Intelligent Technology Ltd.",
-      "ticker": "DTSS",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$6,355,603",
-      "marketCapValue": 6355603,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Mesa Royalty Trust",
-      "ticker": "MTR",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$4,006,905",
-      "marketCapValue": 4006905,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Sports Entertainment Gaming Global Corporation ",
-      "ticker": "SEGG",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$3,125,697",
-      "marketCapValue": 3125697,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "America's Car-Mart, Inc.",
-      "ticker": "CRMT",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$2,893,452",
-      "marketCapValue": 2893452,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Robin Energy Ltd.",
-      "ticker": "RBNE",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$2,478,840",
-      "marketCapValue": 2478840,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "IT Tech Packaging, Inc.",
-      "ticker": "ITP",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$1,232,866",
-      "marketCapValue": 1232866,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-04",
-      "company": "KNOT Offshore Partners LP",
-      "ticker": "KNOP",
-      "session": "장전",
-      "eps": "$0.06",
-      "marketCap": "$301,596,672",
-      "marketCapValue": 301596672,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-04",
-      "company": "Toro Corp.",
-      "ticker": "TORO",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$110,244,264",
-      "marketCapValue": 110244264,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-04",
-      "company": "Tuniu Corporation",
-      "ticker": "TOUR",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$40,413,176",
-      "marketCapValue": 40413176,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-07",
-      "company": "Toll Brothers, Inc.",
-      "ticker": "TOL",
-      "session": "장후",
-      "eps": "$4.89",
-      "marketCap": "$14,236,711,900",
-      "marketCapValue": 14236711900,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-07",
-      "company": "Oil-Dri Corporation Of America",
-      "ticker": "ODC",
-      "session": "장후",
-      "eps": "—",
-      "marketCap": "$1,002,360,700",
-      "marketCapValue": 1002360700,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-07",
-      "company": "Hello Group Inc. ",
-      "ticker": "MOMO",
-      "session": "장전",
-      "eps": "—",
-      "marketCap": "$644,178,690",
-      "marketCapValue": 644178690,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-07",
-      "company": "TRX Gold Corporation",
-      "ticker": "TRX",
-      "session": "미정",
-      "eps": "$0.02",
-      "marketCap": "$248,264,864",
-      "marketCapValue": 248264864,
-      "quarter": "Aug/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Synopsys, Inc.",
-      "ticker": "SNPS",
-      "session": "장후",
-      "eps": "$3.09",
-      "marketCap": "$77,630,087,000",
-      "marketCapValue": 77630087000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "AutoZone, Inc.",
-      "ticker": "AZO",
-      "session": "장전",
-      "eps": "$35.98",
-      "marketCap": "$54,792,540,000",
-      "marketCapValue": 54792540000,
-      "quarter": "Nov/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Sunbelt Rentals Holdings, Inc.",
-      "ticker": "SUNB",
-      "session": "장전",
-      "eps": "$1.16",
-      "marketCap": "$30,642,219,000",
-      "marketCapValue": 30642219000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Caseys General Stores, Inc.",
-      "ticker": "CASY",
-      "session": "장후",
-      "eps": "$5.92",
-      "marketCap": "$25,807,806,500",
-      "marketCapValue": 25807806500,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "GameStop Corporation",
-      "ticker": "GME",
-      "session": "미정",
-      "eps": "$0.20",
-      "marketCap": "$13,606,391,800",
-      "marketCapValue": 13606391800,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "SailPoint, Inc.",
-      "ticker": "SAIL",
-      "session": "장전",
-      "eps": "$0.08",
-      "marketCap": "$13,056,748,500",
-      "marketCapValue": 13056748500,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "lululemon athletica inc.",
-      "ticker": "LULU",
-      "session": "장후",
-      "eps": "$0.98",
-      "marketCap": "$11,345,026,000",
-      "marketCapValue": 11345026000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Core & Main, Inc.",
-      "ticker": "CNM",
-      "session": "장전",
-      "eps": "$0.86",
-      "marketCap": "$8,444,601,300",
-      "marketCapValue": 8444601300,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Navan, Inc.",
-      "ticker": "NAVN",
-      "session": "장후",
-      "eps": "($0.01)",
-      "marketCap": "$7,059,728,400",
-      "marketCapValue": 7059728400,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Ollie's Bargain Outlet Holdings, Inc.",
-      "ticker": "OLLI",
-      "session": "장전",
-      "eps": "$0.77",
-      "marketCap": "$5,542,838,300",
-      "marketCapValue": 5542838300,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Braze, Inc.",
-      "ticker": "BRZE",
-      "session": "장후",
-      "eps": "($0.22)",
-      "marketCap": "$5,271,453,200",
-      "marketCapValue": 5271453200,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "AeroVironment, Inc.",
-      "ticker": "AVAV",
-      "session": "장후",
-      "eps": "$0.46",
-      "marketCap": "$4,643,487,700",
-      "marketCapValue": 4643487700,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Academy Sports and Outdoors, Inc.",
-      "ticker": "ASO",
-      "session": "장전",
-      "eps": "$1.21",
-      "marketCap": "$4,515,579,900",
-      "marketCapValue": 4515579900,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Korn Ferry ",
-      "ticker": "KFY",
-      "session": "미정",
-      "eps": "$1.36",
-      "marketCap": "$4,107,190,270",
-      "marketCapValue": 4107190270,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Thor Industries, Inc.",
-      "ticker": "THO",
-      "session": "장전",
-      "eps": "$0.17",
-      "marketCap": "$4,107,046,910",
-      "marketCapValue": 4107046910,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Brady Corporation",
-      "ticker": "BRC",
-      "session": "장전",
-      "eps": "—",
-      "marketCap": "$3,613,115,390",
-      "marketCapValue": 3613115390,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "United Natural Foods, Inc.",
-      "ticker": "UNFI",
-      "session": "장전",
-      "eps": "$0.67",
-      "marketCap": "$3,052,190,460",
-      "marketCapValue": 3052190460,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "G-III Apparel Group, LTD.",
-      "ticker": "GIII",
-      "session": "장전",
-      "eps": "$1.42",
-      "marketCap": "$1,357,899,010",
-      "marketCapValue": 1357899010,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Yext, Inc.",
-      "ticker": "YEXT",
-      "session": "장전",
-      "eps": "$0.12",
-      "marketCap": "$745,104,320",
-      "marketCapValue": 745104320,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Petco Health and Wellness Company, Inc.",
-      "ticker": "WOOF",
-      "session": "장후",
-      "eps": "$0",
-      "marketCap": "$716,048,380",
-      "marketCapValue": 716048380,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Mama's Creations, Inc.",
-      "ticker": "MAMA",
-      "session": "장후",
-      "eps": "$0.06",
-      "marketCap": "$530,409,024",
-      "marketCapValue": 530409024,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Barnes & Noble Education, Inc",
-      "ticker": "BNED",
-      "session": "장후",
-      "eps": "$0.67",
-      "marketCap": "$427,072,544",
-      "marketCapValue": 427072544,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Designer Brands Inc.",
-      "ticker": "DBI",
-      "session": "장전",
-      "eps": "$0.30",
-      "marketCap": "$307,251,648",
-      "marketCapValue": 307251648,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Gencor Industries Inc.",
-      "ticker": "GENC",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$250,500,128",
-      "marketCapValue": 250500128,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Gloo Holdings, Inc.",
-      "ticker": "GLOO",
-      "session": "장후",
-      "eps": "($0.12)",
-      "marketCap": "$216,928,560",
-      "marketCapValue": 216928560,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Dave & Buster's Entertainment, Inc.",
-      "ticker": "PLAY",
-      "session": "미정",
-      "eps": "($1.46)",
-      "marketCap": "$205,849,104",
-      "marketCapValue": 205849104,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Arqit Quantum Inc.",
-      "ticker": "ARQQ",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$192,992,736",
-      "marketCapValue": 192992736,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Energy Services of America Corporation",
-      "ticker": "ESOA",
-      "session": "미정",
-      "eps": "$0.21",
-      "marketCap": "$163,641,024",
-      "marketCapValue": 163641024,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Vince Holding Corp.",
-      "ticker": "VNCE",
-      "session": "미정",
-      "eps": "$0.36",
-      "marketCap": "$151,324,112",
-      "marketCapValue": 151324112,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Antalpha Platform Holding Company",
-      "ticker": "ANTA",
-      "session": "장전",
-      "eps": "$0.09",
-      "marketCap": "$46,624,000",
-      "marketCapValue": 46624000,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "17 Education & Technology Group Inc.",
-      "ticker": "YQ",
-      "session": "미정",
-      "eps": "($0.15)",
-      "marketCap": "$29,093,244",
-      "marketCapValue": 29093244,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "MIND Technology, Inc.",
-      "ticker": "MIND",
-      "session": "장후",
-      "eps": "—",
-      "marketCap": "$21,177,498",
-      "marketCapValue": 21177498,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Alzamend Neuro, Inc.",
-      "ticker": "ALZN",
-      "session": "미정",
-      "eps": "($0.23)",
-      "marketCap": "$5,211,781",
-      "marketCapValue": 5211781,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Freight Technologies, Inc.",
-      "ticker": "FRGT",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$907,799",
-      "marketCapValue": 907799,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Broadcom Inc.",
-      "ticker": "AVGO",
-      "session": "장후",
-      "eps": "$3.45",
-      "marketCap": "$1,436,194,310,000",
-      "marketCapValue": 1436194310000,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Adobe Inc.",
-      "ticker": "ADBE",
-      "session": "장후",
-      "eps": "$5.11",
-      "marketCap": "$90,617,438,000",
-      "marketCapValue": 90617438000,
-      "quarter": "Nov/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Chewy, Inc.",
-      "ticker": "CHWY",
-      "session": "장전",
-      "eps": "$0.20",
-      "marketCap": "$8,227,450,900",
-      "marketCapValue": 8227450900,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "The Campbell's Company",
-      "ticker": "CPB",
-      "session": "장전",
-      "eps": "$0.44",
-      "marketCap": "$7,190,438,400",
-      "marketCapValue": 7190438400,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Vail Resorts, Inc.",
-      "ticker": "MTN",
-      "session": "장후",
-      "eps": "($5.42)",
-      "marketCap": "$5,195,832,300",
-      "marketCapValue": 5195832300,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Uranium Energy Corp.",
-      "ticker": "UEC",
-      "session": "미정",
-      "eps": "($0.09)",
-      "marketCap": "$2,819,876,860",
-      "marketCapValue": 2819876860,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Photronics, Inc.",
-      "ticker": "PLAB",
-      "session": "장전",
-      "eps": "$0.44",
-      "marketCap": "$1,476,699,140",
-      "marketCapValue": 1476699140,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Versa Bancorp",
-      "ticker": "VRSA",
-      "session": "미정",
-      "eps": "$0.35",
-      "marketCap": "$1,366,252,160",
-      "marketCapValue": 1366252160,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Daktronics, Inc.",
-      "ticker": "DAKT",
-      "session": "장후",
-      "eps": "$0.31",
-      "marketCap": "$880,095,490",
-      "marketCapValue": 880095490,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Cognyte Software Ltd.",
-      "ticker": "CGNT",
-      "session": "장전",
-      "eps": "$0.05",
-      "marketCap": "$594,159,040",
-      "marketCapValue": 594159040,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Oxford Industries, Inc.",
-      "ticker": "OXM",
-      "session": "장후",
-      "eps": "($1.30)",
-      "marketCap": "$393,329,472",
-      "marketCapValue": 393329472,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "J. Jill, Inc.",
-      "ticker": "JILL",
-      "session": "장전",
-      "eps": "$0.59",
-      "marketCap": "$292,354,752",
-      "marketCapValue": 292354752,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Jack In The Box Inc.",
-      "ticker": "JACK",
-      "session": "장후",
-      "eps": "$0.44",
-      "marketCap": "$283,278,720",
-      "marketCapValue": 283278720,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Amtech Systems, Inc.",
-      "ticker": "ASYS",
-      "session": "미정",
-      "eps": "$0.12",
-      "marketCap": "$191,188,464",
-      "marketCapValue": 191188464,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Electrovaya Inc.",
-      "ticker": "ELVA",
-      "session": "미정",
-      "eps": "$0",
-      "marketCap": "$183,910,432",
-      "marketCapValue": 183910432,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "U.S. Gold Corp.",
-      "ticker": "USAU",
-      "session": "미정",
-      "eps": "($0.42)",
-      "marketCap": "$128,758,288",
-      "marketCapValue": 128758288,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Kewaunee Scientific Corporation",
-      "ticker": "KEQU",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$97,544,240",
-      "marketCapValue": 97544240,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Nutriband Inc.",
-      "ticker": "NTRB",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$59,319,732",
-      "marketCapValue": 59319732,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Culp, Inc.",
-      "ticker": "CULP",
-      "session": "미정",
-      "eps": "($0.02)",
-      "marketCap": "$39,734,212",
-      "marketCapValue": 39734212,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "DLH Holdings Corp.",
-      "ticker": "DLHC",
-      "session": "미정",
-      "eps": "($0.28)",
-      "marketCap": "$37,681,892",
-      "marketCapValue": 37681892,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Skillsoft Corp.",
-      "ticker": "SKIL",
-      "session": "미정",
-      "eps": "$1.11",
-      "marketCap": "$15,470,755",
-      "marketCapValue": 15470755,
-      "quarter": "Oct/2026"
-    },
-    {
       "date": "2026-12-10",
       "company": "Costco Wholesale Corporation",
       "ticker": "COST",
       "session": "장후",
-      "eps": "$4.89",
-      "marketCap": "$481,597,424,000",
-      "marketCapValue": 481597424000,
+      "eps": "$4.88",
+      "marketCap": "$485,341,856,000",
+      "marketCapValue": 485341856000,
       "quarter": "Nov/2026"
     },
     {
@@ -2103,8 +973,8 @@
       "ticker": "CIEN",
       "session": "장전",
       "eps": "$1.77",
-      "marketCap": "$34,429,690,000",
-      "marketCapValue": 34429690000,
+      "marketCap": "$41,606,623,000",
+      "marketCapValue": 41606623000,
       "quarter": "Oct/2026"
     },
     {
@@ -2113,8 +983,8 @@
       "ticker": "BIRK",
       "session": "장전",
       "eps": "$0.51",
-      "marketCap": "$5,899,959,300",
-      "marketCapValue": 5899959300,
+      "marketCap": "$5,640,711,200",
+      "marketCapValue": 5640711200,
       "quarter": "Sep/2026"
     },
     {
@@ -2123,8 +993,8 @@
       "ticker": "PL",
       "session": "장후",
       "eps": "($0.08)",
-      "marketCap": "$3,860,427,260",
-      "marketCapValue": 3860427260,
+      "marketCap": "$4,435,307,000",
+      "marketCapValue": 4435307000,
       "quarter": "Oct/2026"
     },
     {
@@ -2133,8 +1003,18 @@
       "ticker": "FIZZ",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$3,487,170,050",
-      "marketCapValue": 3487170050,
+      "marketCap": "$3,565,806,850",
+      "marketCapValue": 3565806850,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Uranium Energy Corp.",
+      "ticker": "UEC",
+      "session": "장전",
+      "eps": "($0.09)",
+      "marketCap": "$3,191,565,310",
+      "marketCapValue": 3191565310,
       "quarter": "Oct/2026"
     },
     {
@@ -2143,19 +1023,19 @@
       "ticker": "RH",
       "session": "미정",
       "eps": "$0.67",
-      "marketCap": "$2,128,465,790",
-      "marketCapValue": 2128465790,
+      "marketCap": "$1,862,833,540",
+      "marketCapValue": 1862833540,
       "quarter": "Oct/2026"
     },
     {
       "date": "2026-12-10",
-      "company": "Kestra Medical Technologies, Ltd.",
-      "ticker": "KMTS",
+      "company": "Hub Group, Inc.",
+      "ticker": "HUBG",
       "session": "미정",
-      "eps": "($0.61)",
-      "marketCap": "$1,567,666,430",
-      "marketCapValue": 1567666430,
-      "quarter": "Oct/2026"
+      "eps": "$0.26",
+      "marketCap": "$1,402,555,780",
+      "marketCapValue": 1402555780,
+      "quarter": "Sep/2026"
     },
     {
       "date": "2026-12-10",
@@ -2163,18 +1043,8 @@
       "ticker": "VZLA",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$1,036,826,050",
-      "marketCapValue": 1036826050,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Quanex Building Products Corporation",
-      "ticker": "NX",
-      "session": "미정",
-      "eps": "$0.79",
-      "marketCap": "$889,028,420",
-      "marketCapValue": 889028420,
+      "marketCap": "$1,159,162,240",
+      "marketCapValue": 1159162240,
       "quarter": "Oct/2026"
     },
     {
@@ -2183,8 +1053,8 @@
       "ticker": "UROY",
       "session": "미정",
       "eps": "($0.01)",
-      "marketCap": "$856,268,100",
-      "marketCapValue": 856268100,
+      "marketCap": "$980,747,650",
+      "marketCapValue": 980747650,
       "quarter": "Oct/2026"
     },
     {
@@ -2193,19 +1063,29 @@
       "ticker": "MITK",
       "session": "장후",
       "eps": "$0.11",
-      "marketCap": "$761,665,660",
-      "marketCapValue": 761665660,
+      "marketCap": "$850,556,740",
+      "marketCapValue": 850556740,
       "quarter": "Sep/2026"
     },
     {
       "date": "2026-12-10",
-      "company": "Frequency Electronics, Inc.",
-      "ticker": "FEIM",
+      "company": "Quanex Building Products Corporation",
+      "ticker": "NX",
       "session": "미정",
-      "eps": "—",
-      "marketCap": "$615,183,300",
-      "marketCapValue": 615183300,
+      "eps": "$0.71",
+      "marketCap": "$846,410,050",
+      "marketCapValue": 846410050,
       "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Achieve Life Sciences, Inc. ",
+      "ticker": "QUIT",
+      "session": "미정",
+      "eps": "($0.19)",
+      "marketCap": "$688,815,680",
+      "marketCapValue": 688815680,
+      "quarter": "Sep/2026"
     },
     {
       "date": "2026-12-10",
@@ -2213,8 +1093,8 @@
       "ticker": "SFIX",
       "session": "장후",
       "eps": "($0.07)",
-      "marketCap": "$324,992,736",
-      "marketCapValue": 324992736,
+      "marketCap": "$297,172,352",
+      "marketCapValue": 297172352,
       "quarter": "Oct/2026"
     },
     {
@@ -2223,8 +1103,8 @@
       "ticker": "FWDI",
       "session": "미정",
       "eps": "$0.02",
-      "marketCap": "$279,337,120",
-      "marketCapValue": 279337120,
+      "marketCap": "$290,738,624",
+      "marketCapValue": 290738624,
       "quarter": "Sep/2026"
     },
     {
@@ -2233,8 +1113,8 @@
       "ticker": "LOVE",
       "session": "장전",
       "eps": "($0.69)",
-      "marketCap": "$202,216,528",
-      "marketCapValue": 202216528,
+      "marketCap": "$182,600,656",
+      "marketCapValue": 182600656,
       "quarter": "Oct/2026"
     },
     {
@@ -2243,8 +1123,18 @@
       "ticker": "IMPP",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$177,689,680",
-      "marketCapValue": 177689680,
+      "marketCap": "$182,211,040",
+      "marketCapValue": 182211040,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Lee Enterprises, Incorporated",
+      "ticker": "LEE",
+      "session": "장전",
+      "eps": "—",
+      "marketCap": "$156,713,072",
+      "marketCapValue": 156713072,
       "quarter": "Sep/2026"
     },
     {
@@ -2253,18 +1143,8 @@
       "ticker": "VRA",
       "session": "장전",
       "eps": "($0.20)",
-      "marketCap": "$157,213,872",
-      "marketCapValue": 157213872,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Hooker Furnishings Corporation",
-      "ticker": "HOFT",
-      "session": "미정",
-      "eps": "$0.15",
-      "marketCap": "$146,269,248",
-      "marketCapValue": 146269248,
+      "marketCap": "$156,353,216",
+      "marketCapValue": 156353216,
       "quarter": "Oct/2026"
     },
     {
@@ -2273,9 +1153,29 @@
       "ticker": "DLTH",
       "session": "장전",
       "eps": "($0.32)",
-      "marketCap": "$143,658,912",
-      "marketCapValue": 143658912,
+      "marketCap": "$156,200,560",
+      "marketCapValue": 156200560,
       "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Hooker Furnishings Corporation",
+      "ticker": "HOFT",
+      "session": "장전",
+      "eps": "$0.15",
+      "marketCap": "$147,017,712",
+      "marketCapValue": 147017712,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Intchains Group Limited",
+      "ticker": "ICG",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$120,770,824",
+      "marketCapValue": 120770824,
+      "quarter": "Sep/2026"
     },
     {
       "date": "2026-12-10",
@@ -2283,9 +1183,19 @@
       "ticker": "LAKE",
       "session": "장후",
       "eps": "$0.09",
-      "marketCap": "$83,323,992",
-      "marketCapValue": 83323992,
+      "marketCap": "$103,981,192",
+      "marketCapValue": 103981192,
       "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "DouYu International Holdings Limited",
+      "ticker": "DOYU",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$102,004,544",
+      "marketCapValue": 102004544,
+      "quarter": "Sep/2026"
     },
     {
       "date": "2026-12-10",
@@ -2293,8 +1203,8 @@
       "ticker": "MAYS",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$80,631,200",
-      "marketCapValue": 80631200,
+      "marketCap": "$78,673,272",
+      "marketCapValue": 78673272,
       "quarter": "Oct/2026"
     },
     {
@@ -2303,8 +1213,8 @@
       "ticker": "RENT",
       "session": "장전",
       "eps": "—",
-      "marketCap": "$71,819,000",
-      "marketCapValue": 71819000,
+      "marketCap": "$61,179,152",
+      "marketCapValue": 61179152,
       "quarter": "Oct/2026"
     },
     {
@@ -2313,18 +1223,8 @@
       "ticker": "RFL",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$41,224,664",
-      "marketCapValue": 41224664,
-      "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "BriaCell Therapeutics Corp.",
-      "ticker": "BCTX",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$30,158,688",
-      "marketCapValue": 30158688,
+      "marketCap": "$41,772,520",
+      "marketCapValue": 41772520,
       "quarter": "Oct/2026"
     },
     {
@@ -2333,18 +1233,88 @@
       "ticker": "CMTL",
       "session": "미정",
       "eps": "($0.27)",
-      "marketCap": "$30,137,266",
-      "marketCapValue": 30137266,
+      "marketCap": "$33,753,736",
+      "marketCapValue": 33753736,
       "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "BriaCell Therapeutics Corp.",
+      "ticker": "BCTX",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$27,897,028",
+      "marketCapValue": 27897028,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Blaize Holdings, Inc.",
+      "ticker": "BZAI",
+      "session": "미정",
+      "eps": "($0.17)",
+      "marketCap": "$23,927,214",
+      "marketCapValue": 23927214,
+      "quarter": "Sep/2026"
     },
     {
       "date": "2026-12-10",
       "company": "Live Ventures Incorporated",
       "ticker": "LIVE",
+      "session": "장전",
+      "eps": "—",
+      "marketCap": "$21,808,758",
+      "marketCapValue": 21808758,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Shuttle Pharmaceuticals Holdings, Inc.",
+      "ticker": "SHPH",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$22,269,506",
-      "marketCapValue": 22269506,
+      "marketCap": "$19,392,312",
+      "marketCapValue": 19392312,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "PermRock Royalty Trust",
+      "ticker": "PRT",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$12,774,019",
+      "marketCapValue": 12774019,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Datasea Intelligent Technology Ltd.",
+      "ticker": "DTSS",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$7,141,759",
+      "marketCapValue": 7141759,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Mesa Royalty Trust",
+      "ticker": "MTR",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$4,503,552",
+      "marketCapValue": 4503552,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Sports Entertainment Gaming Global Corporation ",
+      "ticker": "SEGG",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$2,249,644",
+      "marketCapValue": 2249644,
       "quarter": "Sep/2026"
     },
     {
@@ -2353,9 +1323,19 @@
       "ticker": "CIIT",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$1,349,804",
-      "marketCapValue": 1349804,
+      "marketCap": "$1,906,303",
+      "marketCapValue": 1906303,
       "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "IT Tech Packaging, Inc.",
+      "ticker": "ITP",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$1,362,641",
+      "marketCapValue": 1362641,
+      "quarter": "Sep/2026"
     },
     {
       "date": "2026-12-11",
@@ -2363,19 +1343,9 @@
       "ticker": "JOUT",
       "session": "장전",
       "eps": "($0.74)",
-      "marketCap": "$496,421,952",
-      "marketCapValue": 496421952,
+      "marketCap": "$471,270,752",
+      "marketCapValue": 471270752,
       "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-11",
-      "company": "Perma-Pipe International Holdings, Inc.",
-      "ticker": "PPIH",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$213,812,224",
-      "marketCapValue": 213812224,
-      "quarter": "Oct/2026"
     },
     {
       "date": "2026-12-11",
@@ -2383,8 +1353,8 @@
       "ticker": "MSB",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$186,304,144",
-      "marketCapValue": 186304144,
+      "marketCap": "$180,268,944",
+      "marketCapValue": 180268944,
       "quarter": "Oct/2026"
     },
     {
@@ -2393,8 +1363,8 @@
       "ticker": "AXR",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$106,017,744",
-      "marketCapValue": 106017744,
+      "marketCap": "$106,763,224",
+      "marketCapValue": 106763224,
       "quarter": "Oct/2026"
     },
     {
@@ -2403,8 +1373,8 @@
       "ticker": "PFX",
       "session": "미정",
       "eps": "$0.60",
-      "marketCap": "$77,579,232",
-      "marketCapValue": 77579232,
+      "marketCap": "$81,113,464",
+      "marketCapValue": 81113464,
       "quarter": "Sep/2026"
     },
     {
@@ -2413,8 +1383,8 @@
       "ticker": "ZDGE",
       "session": "미정",
       "eps": "$0.02",
-      "marketCap": "$39,583,112",
-      "marketCapValue": 39583112,
+      "marketCap": "$38,651,744",
+      "marketCapValue": 38651744,
       "quarter": "Oct/2026"
     },
     {
@@ -2423,8 +1393,8 @@
       "ticker": "EDSA",
       "session": "미정",
       "eps": "($0.57)",
-      "marketCap": "$30,653,452",
-      "marketCapValue": 30653452,
+      "marketCap": "$33,219,160",
+      "marketCapValue": 33219160,
       "quarter": "Sep/2026"
     },
     {
@@ -2433,8 +1403,8 @@
       "ticker": "ORCL",
       "session": "장후",
       "eps": "$1.56",
-      "marketCap": "$314,105,692,000",
-      "marketCapValue": 314105692000,
+      "marketCap": "$325,626,135,000",
+      "marketCapValue": 325626135000,
       "quarter": "Nov/2026"
     },
     {
@@ -2443,9 +1413,19 @@
       "ticker": "ABVX",
       "session": "장후",
       "eps": "($1.27)",
-      "marketCap": "$7,333,681,700",
-      "marketCapValue": 7333681700,
+      "marketCap": "$6,985,539,100",
+      "marketCapValue": 6985539100,
       "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Kestra Medical Technologies, Ltd.",
+      "ticker": "KMTS",
+      "session": "장후",
+      "eps": "($0.61)",
+      "marketCap": "$1,633,780,100",
+      "marketCapValue": 1633780100,
+      "quarter": "Oct/2026"
     },
     {
       "date": "2026-12-14",
@@ -2453,9 +1433,19 @@
       "ticker": "SGU",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$433,764,288",
-      "marketCapValue": 433764288,
+      "marketCap": "$424,249,024",
+      "marketCapValue": 424249024,
       "quarter": "Sep/2026"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Dave & Buster's Entertainment, Inc.",
+      "ticker": "PLAY",
+      "session": "장후",
+      "eps": "($1.46)",
+      "marketCap": "$211,770,320",
+      "marketCapValue": 211770320,
+      "quarter": "Oct/2026"
     },
     {
       "date": "2026-12-14",
@@ -2463,8 +1453,8 @@
       "ticker": "VIRC",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$96,001,632",
-      "marketCapValue": 96001632,
+      "marketCap": "$92,218,320",
+      "marketCapValue": 92218320,
       "quarter": "Oct/2026"
     },
     {
@@ -2473,29 +1463,9 @@
       "ticker": "COE",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$64,939,076",
-      "marketCapValue": 64939076,
+      "marketCap": "$65,119,296",
+      "marketCapValue": 65119296,
       "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-15",
-      "company": "Lennar Corporation",
-      "ticker": "LEN",
-      "session": "미정",
-      "eps": "$1.44",
-      "marketCap": "$20,647,362,600",
-      "marketCapValue": 20647362600,
-      "quarter": "Nov/2026"
-    },
-    {
-      "date": "2026-12-15",
-      "company": "Lennar Corporation",
-      "ticker": "LEN.B",
-      "session": "미정",
-      "eps": "—",
-      "marketCap": "$20,647,362,600",
-      "marketCapValue": 20647362600,
-      "quarter": "Nov/2026"
     },
     {
       "date": "2026-12-15",
@@ -2503,8 +1473,8 @@
       "ticker": "NDSN",
       "session": "장후",
       "eps": "$3.46",
-      "marketCap": "$17,880,610,800",
-      "marketCapValue": 17880610800,
+      "marketCap": "$18,859,247,600",
+      "marketCapValue": 18859247600,
       "quarter": "Oct/2026"
     },
     {
@@ -2513,8 +1483,8 @@
       "ticker": "WOR",
       "session": "장후",
       "eps": "$0.70",
-      "marketCap": "$2,858,048,260",
-      "marketCapValue": 2858048260,
+      "marketCap": "$2,894,993,150",
+      "marketCapValue": 2894993150,
       "quarter": "Nov/2026"
     },
     {
@@ -2523,8 +1493,8 @@
       "ticker": "OGI",
       "session": "미정",
       "eps": "$0.02",
-      "marketCap": "$89,151,264",
-      "marketCapValue": 89151264,
+      "marketCap": "$91,941,952",
+      "marketCapValue": 91941952,
       "quarter": "Sep/2026"
     },
     {
@@ -2533,8 +1503,8 @@
       "ticker": "CSPI",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$79,737,904",
-      "marketCapValue": 79737904,
+      "marketCap": "$87,903,224",
+      "marketCapValue": 87903224,
       "quarter": "Sep/2026"
     },
     {
@@ -2543,8 +1513,8 @@
       "ticker": "GNSS",
       "session": "장후",
       "eps": "$0",
-      "marketCap": "$61,026,292",
-      "marketCapValue": 61026292,
+      "marketCap": "$67,857,592",
+      "marketCapValue": 67857592,
       "quarter": "Sep/2026"
     },
     {
@@ -2553,18 +1523,38 @@
       "ticker": "NMTC",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$6,646,296",
-      "marketCapValue": 6646296,
+      "marketCap": "$9,014,705",
+      "marketCapValue": 9014705,
       "quarter": "Sep/2026"
     },
     {
       "date": "2026-12-16",
       "company": "Jabil Inc.",
       "ticker": "JBL",
-      "session": "미정",
+      "session": "장전",
       "eps": "$3.64",
-      "marketCap": "$23,492,595,700",
-      "marketCapValue": 23492595700,
+      "marketCap": "$26,541,670,400",
+      "marketCapValue": 26541670400,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Lennar Corporation",
+      "ticker": "LEN",
+      "session": "장후",
+      "eps": "$1.44",
+      "marketCap": "$18,775,087,100",
+      "marketCapValue": 18775087100,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Lennar Corporation",
+      "ticker": "LEN.B",
+      "session": "장후",
+      "eps": "—",
+      "marketCap": "$18,775,087,100",
+      "marketCapValue": 18775087100,
       "quarter": "Nov/2026"
     },
     {
@@ -2573,29 +1563,19 @@
       "ticker": "TTC",
       "session": "장전",
       "eps": "$0.97",
-      "marketCap": "$10,026,744,800",
-      "marketCapValue": 10026744800,
+      "marketCap": "$10,092,062,700",
+      "marketCapValue": 10092062700,
       "quarter": "Oct/2026"
     },
     {
       "date": "2026-12-16",
       "company": "ABM Industries Incorporated",
       "ticker": "ABM",
-      "session": "미정",
+      "session": "장전",
       "eps": "$1.24",
-      "marketCap": "$3,232,008,700",
-      "marketCapValue": 3232008700,
+      "marketCap": "$3,208,562,690",
+      "marketCapValue": 3208562690,
       "quarter": "Oct/2026"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "Enerpac Tool Group Corp.",
-      "ticker": "EPAC",
-      "session": "미정",
-      "eps": "$0.34",
-      "marketCap": "$1,957,311,870",
-      "marketCapValue": 1957311870,
-      "quarter": "Nov/2026"
     },
     {
       "date": "2026-12-16",
@@ -2603,8 +1583,18 @@
       "ticker": "WS",
       "session": "미정",
       "eps": "$0.99",
-      "marketCap": "$1,882,233,340",
-      "marketCapValue": 1882233340,
+      "marketCap": "$1,989,789,570",
+      "marketCapValue": 1989789570,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Enerpac Tool Group Corp.",
+      "ticker": "EPAC",
+      "session": "미정",
+      "eps": "$0.34",
+      "marketCap": "$1,936,789,630",
+      "marketCapValue": 1936789630,
       "quarter": "Nov/2026"
     },
     {
@@ -2613,8 +1603,8 @@
       "ticker": "MLKN",
       "session": "장후",
       "eps": "$0.45",
-      "marketCap": "$1,433,787,780",
-      "marketCapValue": 1433787780,
+      "marketCap": "$1,336,780,030",
+      "marketCapValue": 1336780030,
       "quarter": "Nov/2026"
     },
     {
@@ -2623,18 +1613,8 @@
       "ticker": "OPXS",
       "session": "미정",
       "eps": "$0.25",
-      "marketCap": "$53,730,220",
-      "marketCapValue": 53730220,
-      "quarter": "Sep/2026"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "Veru Inc.",
-      "ticker": "VERU",
-      "session": "미정",
-      "eps": "($0.34)",
-      "marketCap": "$36,658,188",
-      "marketCapValue": 36658188,
+      "marketCap": "$58,462,932",
+      "marketCapValue": 58462932,
       "quarter": "Sep/2026"
     },
     {
@@ -2643,8 +1623,8 @@
       "ticker": "YI",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$21,640,532",
-      "marketCapValue": 21640532,
+      "marketCap": "$24,543,530",
+      "marketCapValue": 24543530,
       "quarter": "Sep/2026"
     },
     {
@@ -2653,8 +1633,8 @@
       "ticker": "JOB",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$20,142,958",
-      "marketCapValue": 20142958,
+      "marketCap": "$20,362,700",
+      "marketCapValue": 20362700,
       "quarter": "Sep/2026"
     },
     {
@@ -2663,8 +1643,8 @@
       "ticker": "MU",
       "session": "장후",
       "eps": "$37.95",
-      "marketCap": "$681,065,320,000",
-      "marketCapValue": 681065320000,
+      "marketCap": "$862,135,260,000",
+      "marketCapValue": 862135260000,
       "quarter": "Nov/2026"
     },
     {
@@ -2672,9 +1652,9 @@
       "company": "Accenture plc",
       "ticker": "ACN",
       "session": "장전",
-      "eps": "$3.91",
-      "marketCap": "$160,821,150,000",
-      "marketCapValue": 160821150000,
+      "eps": "$3.90",
+      "marketCap": "$166,980,092,000",
+      "marketCapValue": 166980092000,
       "quarter": "Nov/2026"
     },
     {
@@ -2683,8 +1663,8 @@
       "ticker": "CTAS",
       "session": "미정",
       "eps": "$1.36",
-      "marketCap": "$90,394,149,000",
-      "marketCapValue": 90394149000,
+      "marketCap": "$86,717,227,000",
+      "marketCapValue": 86717227000,
       "quarter": "Nov/2026"
     },
     {
@@ -2693,8 +1673,8 @@
       "ticker": "NKE",
       "session": "장후",
       "eps": "$0.34",
-      "marketCap": "$54,451,421,000",
-      "marketCapValue": 54451421000,
+      "marketCap": "$53,575,090,000",
+      "marketCapValue": 53575090000,
       "quarter": "Nov/2026"
     },
     {
@@ -2703,8 +1683,8 @@
       "ticker": "HEI",
       "session": "미정",
       "eps": "$1.62",
-      "marketCap": "$47,022,776,000",
-      "marketCapValue": 47022776000,
+      "marketCap": "$51,250,438,000",
+      "marketCapValue": 51250438000,
       "quarter": "Oct/2026"
     },
     {
@@ -2713,8 +1693,8 @@
       "ticker": "HEI.A",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$47,022,776,000",
-      "marketCapValue": 47022776000,
+      "marketCap": "$51,250,438,000",
+      "marketCapValue": 51250438000,
       "quarter": "Oct/2026"
     },
     {
@@ -2723,8 +1703,8 @@
       "ticker": "GIS",
       "session": "장전",
       "eps": "$0.96",
-      "marketCap": "$19,382,409,200",
-      "marketCapValue": 19382409200,
+      "marketCap": "$17,821,122,600",
+      "marketCapValue": 17821122600,
       "quarter": "Nov/2026"
     },
     {
@@ -2733,8 +1713,8 @@
       "ticker": "KEP",
       "session": "미정",
       "eps": "$1.17",
-      "marketCap": "$11,966,210,000",
-      "marketCapValue": 11966210000,
+      "marketCap": "$12,967,673,900",
+      "marketCapValue": 12967673900,
       "quarter": "Sep/2026"
     },
     {
@@ -2743,8 +1723,8 @@
       "ticker": "FDS",
       "session": "장전",
       "eps": "$5.03",
-      "marketCap": "$11,446,836,200",
-      "marketCapValue": 11446836200,
+      "marketCap": "$11,434,139,600",
+      "marketCapValue": 11434139600,
       "quarter": "Nov/2026"
     },
     {
@@ -2752,9 +1732,9 @@
       "company": "CarMax Inc",
       "ticker": "KMX",
       "session": "장전",
-      "eps": "$0.43",
-      "marketCap": "$7,337,023,500",
-      "marketCapValue": 7337023500,
+      "eps": "$0.41",
+      "marketCap": "$7,099,979,300",
+      "marketCapValue": 7099979300,
       "quarter": "Nov/2026"
     },
     {
@@ -2763,8 +1743,8 @@
       "ticker": "BB",
       "session": "장전",
       "eps": "$0.04",
-      "marketCap": "$5,047,923,200",
-      "marketCapValue": 5047923200,
+      "marketCap": "$6,341,715,500",
+      "marketCapValue": 6341715500,
       "quarter": "Nov/2026"
     },
     {
@@ -2773,18 +1753,28 @@
       "ticker": "KBH",
       "session": "미정",
       "eps": "$1.21",
-      "marketCap": "$3,034,491,140",
-      "marketCapValue": 3034491140,
+      "marketCap": "$2,860,709,630",
+      "marketCapValue": 2860709630,
       "quarter": "Nov/2026"
     },
     {
       "date": "2026-12-17",
       "company": "Mission Produce, Inc.",
       "ticker": "AVO",
-      "session": "미정",
+      "session": "장후",
       "eps": "$0.33",
-      "marketCap": "$953,064,260",
-      "marketCapValue": 953064260,
+      "marketCap": "$974,983,870",
+      "marketCapValue": 974983870,
+      "quarter": "Oct/2026"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "FuelCell Energy, Inc.",
+      "ticker": "FCEL",
+      "session": "장전",
+      "eps": "($0.31)",
+      "marketCap": "$889,090,690",
+      "marketCapValue": 889090690,
       "quarter": "Oct/2026"
     },
     {
@@ -2793,19 +1783,9 @@
       "ticker": "SCHL",
       "session": "미정",
       "eps": "$3.52",
-      "marketCap": "$698,638,400",
-      "marketCapValue": 698638400,
+      "marketCap": "$698,454,340",
+      "marketCapValue": 698454340,
       "quarter": "Nov/2026"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "FuelCell Energy, Inc.",
-      "ticker": "FCEL",
-      "session": "미정",
-      "eps": "($0.31)",
-      "marketCap": "$594,859,200",
-      "marketCapValue": 594859200,
-      "quarter": "Oct/2026"
     },
     {
       "date": "2026-12-17",
@@ -2813,8 +1793,8 @@
       "ticker": "IA",
       "session": "미정",
       "eps": "$0.27",
-      "marketCap": "$330,060,736",
-      "marketCapValue": 330060736,
+      "marketCap": "$360,489,344",
+      "marketCapValue": 360489344,
       "quarter": "Sep/2026"
     },
     {
@@ -2823,8 +1803,8 @@
       "ticker": "UXIN",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$148,497,680",
-      "marketCapValue": 148497680,
+      "marketCap": "$188,083,120",
+      "marketCapValue": 188083120,
       "quarter": "Sep/2026"
     },
     {
@@ -2833,8 +1813,8 @@
       "ticker": "OCC",
       "session": "미정",
       "eps": "$0.22",
-      "marketCap": "$68,525,688",
-      "marketCapValue": 68525688,
+      "marketCap": "$86,386,576",
+      "marketCapValue": 86386576,
       "quarter": "Oct/2026"
     },
     {
@@ -2843,8 +1823,8 @@
       "ticker": "LFS",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$46,746,760",
-      "marketCapValue": 46746760,
+      "marketCap": "$44,356,304",
+      "marketCapValue": 44356304,
       "quarter": "Sep/2026"
     },
     {
@@ -2853,8 +1833,8 @@
       "ticker": "SDA",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$20,770,380",
-      "marketCapValue": 20770380,
+      "marketCap": "$28,207,994",
+      "marketCapValue": 28207994,
       "quarter": "Sep/2026"
     },
     {
@@ -2863,8 +1843,8 @@
       "ticker": "BLIN",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$6,354,119",
-      "marketCapValue": 6354119,
+      "marketCap": "$6,841,734",
+      "marketCapValue": 6841734,
       "quarter": "Sep/2026"
     },
     {
@@ -2873,8 +1853,8 @@
       "ticker": "PMCB",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$2,340,770",
-      "marketCapValue": 2340770,
+      "marketCap": "$2,833,265",
+      "marketCapValue": 2833265,
       "quarter": "Oct/2026"
     },
     {
@@ -2883,8 +1863,8 @@
       "ticker": "PAYX",
       "session": "미정",
       "eps": "$1.29",
-      "marketCap": "$42,180,125,000",
-      "marketCapValue": 42180125000,
+      "marketCap": "$41,044,550,000",
+      "marketCapValue": 41044550000,
       "quarter": "Nov/2026"
     },
     {
@@ -2893,8 +1873,8 @@
       "ticker": "CCL",
       "session": "미정",
       "eps": "$0.22",
-      "marketCap": "$37,649,084,000",
-      "marketCapValue": 37649084000,
+      "marketCap": "$39,531,536,000",
+      "marketCapValue": 39531536000,
       "quarter": "Nov/2026"
     },
     {
@@ -2903,18 +1883,8 @@
       "ticker": "DRI",
       "session": "장전",
       "eps": "$2.28",
-      "marketCap": "$27,285,620,700",
-      "marketCapValue": 27285620700,
-      "quarter": "Nov/2026"
-    },
-    {
-      "date": "2026-12-18",
-      "company": "ConAgra Brands, Inc.",
-      "ticker": "CAG",
-      "session": "미정",
-      "eps": "$0.34",
-      "marketCap": "$7,481,038,300",
-      "marketCapValue": 7481038300,
+      "marketCap": "$27,604,684,800",
+      "marketCapValue": 27604684800,
       "quarter": "Nov/2026"
     },
     {
@@ -2923,8 +1893,18 @@
       "ticker": "LW",
       "session": "미정",
       "eps": "$0.87",
-      "marketCap": "$7,214,184,400",
-      "marketCapValue": 7214184400,
+      "marketCap": "$7,182,494,700",
+      "marketCapValue": 7182494700,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "ConAgra Brands, Inc.",
+      "ticker": "CAG",
+      "session": "미정",
+      "eps": "$0.34",
+      "marketCap": "$7,060,916,200",
+      "marketCapValue": 7060916200,
       "quarter": "Nov/2026"
     },
     {
@@ -2933,8 +1913,8 @@
       "ticker": "WGO",
       "session": "미정",
       "eps": "$0.30",
-      "marketCap": "$919,213,760",
-      "marketCapValue": 919213760,
+      "marketCap": "$852,294,530",
+      "marketCapValue": 852294530,
       "quarter": "Nov/2026"
     },
     {
@@ -2943,8 +1923,8 @@
       "ticker": "OTLK",
       "session": "미정",
       "eps": "($0.08)",
-      "marketCap": "$108,309,816",
-      "marketCapValue": 108309816,
+      "marketCap": "$113,933,456",
+      "marketCapValue": 113933456,
       "quarter": "Sep/2026"
     },
     {
@@ -2953,8 +1933,8 @@
       "ticker": "BDL",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$87,393,584",
-      "marketCapValue": 87393584,
+      "marketCap": "$84,940,168",
+      "marketCapValue": 84940168,
       "quarter": "Sep/2026"
     },
     {
@@ -2963,8 +1943,8 @@
       "ticker": "BRN",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$11,411,765",
-      "marketCapValue": 11411765,
+      "marketCap": "$11,390,114",
+      "marketCapValue": 11390114,
       "quarter": "Sep/2026"
     },
     {
@@ -2973,8 +1953,8 @@
       "ticker": "YCBD",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$5,025,977",
-      "marketCapValue": 5025977,
+      "marketCap": "$5,686,972",
+      "marketCapValue": 5686972,
       "quarter": "Sep/2026"
     },
     {
@@ -2983,8 +1963,8 @@
       "ticker": "SGRX",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$1,229,044",
-      "marketCapValue": 1229044,
+      "marketCap": "$1,254,864",
+      "marketCapValue": 1254864,
       "quarter": "Sep/2026"
     },
     {
@@ -2993,8 +1973,8 @@
       "ticker": "VALU",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$355,675,328",
-      "marketCapValue": 355675328,
+      "marketCap": "$368,622,624",
+      "marketCapValue": 368622624,
       "quarter": "Oct/2026"
     },
     {
@@ -3003,8 +1983,8 @@
       "ticker": "CSBR",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$65,695,648",
-      "marketCapValue": 65695648,
+      "marketCap": "$65,834,832",
+      "marketCapValue": 65834832,
       "quarter": "Oct/2026"
     },
     {
@@ -3013,8 +1993,8 @@
       "ticker": "HYFT",
       "session": "미정",
       "eps": "($0.05)",
-      "marketCap": "$33,192,736",
-      "marketCapValue": 33192736,
+      "marketCap": "$33,934,900",
+      "marketCapValue": 33934900,
       "quarter": "Oct/2026"
     },
     {
@@ -3023,18 +2003,18 @@
       "ticker": "ARKR",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$16,408,014",
-      "marketCapValue": 16408014,
+      "marketCap": "$15,217,983",
+      "marketCapValue": 15217983,
       "quarter": "Sep/2026"
     },
     {
       "date": "2026-12-21",
-      "company": "Netcapital Inc.",
-      "ticker": "NCPL",
+      "company": "HeartSciences Inc.",
+      "ticker": "HSCS",
       "session": "미정",
-      "eps": "—",
-      "marketCap": "$14,994,460",
-      "marketCapValue": 14994460,
+      "eps": "($0.74)",
+      "marketCap": "$11,450,408",
+      "marketCapValue": 11450408,
       "quarter": "Oct/2026"
     },
     {
@@ -3043,18 +2023,18 @@
       "ticker": "IHT",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$11,785,797",
-      "marketCapValue": 11785797,
+      "marketCap": "$10,124,561",
+      "marketCapValue": 10124561,
       "quarter": "Oct/2026"
     },
     {
       "date": "2026-12-21",
-      "company": "HeartSciences Inc.",
-      "ticker": "HSCS",
+      "company": "Netcapital Inc.",
+      "ticker": "NCPL",
       "session": "미정",
-      "eps": "($0.74)",
-      "marketCap": "$10,543,445",
-      "marketCapValue": 10543445,
+      "eps": "—",
+      "marketCap": "$8,244,461",
+      "marketCapValue": 8244461,
       "quarter": "Oct/2026"
     },
     {
@@ -3063,8 +2043,8 @@
       "ticker": "INHD",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$5,184,650",
-      "marketCapValue": 5184650,
+      "marketCap": "$6,674,849",
+      "marketCapValue": 6674849,
       "quarter": "Sep/2026"
     },
     {
@@ -3073,8 +2053,8 @@
       "ticker": "OPTT",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$2,075,640",
-      "marketCapValue": 2075640,
+      "marketCap": "$925,272",
+      "marketCapValue": 925272,
       "quarter": "Oct/2026"
     },
     {
@@ -3083,8 +2063,8 @@
       "ticker": "DRUG",
       "session": "미정",
       "eps": "($1.07)",
-      "marketCap": "$223,885,984",
-      "marketCapValue": 223885984,
+      "marketCap": "$324,241,920",
+      "marketCapValue": 324241920,
       "quarter": "Sep/2026"
     },
     {
@@ -3093,8 +2073,8 @@
       "ticker": "LMNR",
       "session": "미정",
       "eps": "$0.08",
-      "marketCap": "$196,550,960",
-      "marketCapValue": 196550960,
+      "marketCap": "$184,039,872",
+      "marketCapValue": 184039872,
       "quarter": "Oct/2026"
     },
     {
@@ -3103,8 +2083,8 @@
       "ticker": "CTOR",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$43,924,320",
-      "marketCapValue": 43924320,
+      "marketCap": "$54,765,928",
+      "marketCapValue": 54765928,
       "quarter": "Sep/2026"
     },
     {
@@ -3113,8 +2093,8 @@
       "ticker": "CTXR",
       "session": "미정",
       "eps": "($0.41)",
-      "marketCap": "$14,890,274",
-      "marketCapValue": 14890274,
+      "marketCap": "$15,675,417",
+      "marketCapValue": 15675417,
       "quarter": "Sep/2026"
     },
     {
@@ -3123,8 +2103,8 @@
       "ticker": "GTIM",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$13,091,791",
-      "marketCapValue": 13091791,
+      "marketCap": "$14,253,160",
+      "marketCapValue": 14253160,
       "quarter": "Sep/2026"
     },
     {
@@ -3133,8 +2113,8 @@
       "ticker": "TRIB",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$4,285,206",
-      "marketCapValue": 4285206,
+      "marketCap": "$3,984,347",
+      "marketCapValue": 3984347,
       "quarter": "Sep/2026"
     },
     {
@@ -3143,8 +2123,8 @@
       "ticker": "YYAI",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$2,838,956",
-      "marketCapValue": 2838956,
+      "marketCap": "$2,895,313",
+      "marketCapValue": 2895313,
       "quarter": "Oct/2026"
     },
     {
@@ -3153,8 +2133,8 @@
       "ticker": "EBF",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$505,849,376",
-      "marketCapValue": 505849376,
+      "marketCap": "$477,493,440",
+      "marketCapValue": 477493440,
       "quarter": "Nov/2026"
     },
     {
@@ -3163,8 +2143,8 @@
       "ticker": "ENGN",
       "session": "미정",
       "eps": "($0.48)",
-      "marketCap": "$121,299,536",
-      "marketCapValue": 121299536,
+      "marketCap": "$146,765,728",
+      "marketCapValue": 146765728,
       "quarter": "Oct/2026"
     },
     {
@@ -3173,8 +2153,8 @@
       "ticker": "SIF",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$89,934,360",
-      "marketCapValue": 89934360,
+      "marketCap": "$100,754,000",
+      "marketCapValue": 100754000,
       "quarter": "Sep/2026"
     },
     {
@@ -3193,8 +2173,8 @@
       "ticker": "MSS",
       "session": "미정",
       "eps": "$0.20",
-      "marketCap": "$2,419,194",
-      "marketCapValue": 2419194,
+      "marketCap": "$2,562,909",
+      "marketCapValue": 2562909,
       "quarter": "Oct/2026"
     },
     {
@@ -3203,8 +2183,8 @@
       "ticker": "TAYD",
       "session": "미정",
       "eps": "$0.88",
-      "marketCap": "$174,961,792",
-      "marketCapValue": 174961792,
+      "marketCap": "$192,984,432",
+      "marketCapValue": 192984432,
       "quarter": "Nov/2026"
     },
     {
@@ -3213,8 +2193,8 @@
       "ticker": "NRT",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$57,808,812",
-      "marketCapValue": 57808812,
+      "marketCap": "$58,819,776",
+      "marketCapValue": 58819776,
       "quarter": "Oct/2026"
     },
     {
@@ -3223,8 +2203,8 @@
       "ticker": "RCON",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$21,012,896",
-      "marketCapValue": 21012896,
+      "marketCap": "$23,083,776",
+      "marketCapValue": 23083776,
       "quarter": "Sep/2026"
     },
     {
@@ -3233,9 +2213,279 @@
       "ticker": "DOGZ",
       "session": "미정",
       "eps": "—",
-      "marketCap": "$4,021,034",
-      "marketCapValue": 4021034,
+      "marketCap": "$11,566,200",
+      "marketCapValue": 11566200,
       "quarter": "Sep/2026"
+    },
+    {
+      "date": "2027-01-04",
+      "company": "Daily Journal Corp. (S.C.)",
+      "ticker": "DJCO",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$697,546,880",
+      "marketCapValue": 697546880,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2027-01-04",
+      "company": "iHuman Inc.",
+      "ticker": "IH",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$45,746,012",
+      "marketCapValue": 45746012,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2027-01-04",
+      "company": "EZGO Technologies Ltd.",
+      "ticker": "EZGO",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$22,453,010",
+      "marketCapValue": 22453010,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2027-01-04",
+      "company": "Cel-Sci Corporation",
+      "ticker": "CVM",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$22,338,012",
+      "marketCapValue": 22338012,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2027-01-04",
+      "company": "Aurelion Inc. ",
+      "ticker": "AURE",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$21,492,028",
+      "marketCapValue": 21492028,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2027-01-04",
+      "company": "Cemtrex Inc.",
+      "ticker": "CETX",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$2,264,339",
+      "marketCapValue": 2264339,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2027-01-04",
+      "company": "DEFSEC Technologies Inc.",
+      "ticker": "DFSC",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$1,984,730",
+      "marketCapValue": 1984730,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2027-01-05",
+      "company": "AAR Corp.",
+      "ticker": "AIR",
+      "session": "미정",
+      "eps": "$1.39",
+      "marketCap": "$4,579,728,400",
+      "marketCapValue": 4579728400,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-05",
+      "company": "Penguin Solutions, Inc.",
+      "ticker": "PENG",
+      "session": "미정",
+      "eps": "$0.88",
+      "marketCap": "$2,812,005,890",
+      "marketCapValue": 2812005890,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-05",
+      "company": "AngioDynamics, Inc.",
+      "ticker": "ANGO",
+      "session": "미정",
+      "eps": "($0.11)",
+      "marketCap": "$453,346,976",
+      "marketCapValue": 453346976,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Constellation Brands Inc",
+      "ticker": "STZ",
+      "session": "미정",
+      "eps": "$2.74",
+      "marketCap": "$24,467,793,900",
+      "marketCapValue": 24467793900,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Jefferies Financial Group Inc.",
+      "ticker": "JEF",
+      "session": "미정",
+      "eps": "$0.79",
+      "marketCap": "$9,777,036,300",
+      "marketCapValue": 9777036300,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "MSC Industrial Direct Company, Inc.",
+      "ticker": "MSM",
+      "session": "미정",
+      "eps": "$1.28",
+      "marketCap": "$6,607,473,200",
+      "marketCapValue": 6607473200,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Albertsons Companies, Inc.",
+      "ticker": "ACI",
+      "session": "미정",
+      "eps": "$0.61",
+      "marketCap": "$5,645,789,200",
+      "marketCapValue": 5645789200,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "PriceSmart, Inc.",
+      "ticker": "PSMT",
+      "session": "장후",
+      "eps": "—",
+      "marketCap": "$5,426,357,200",
+      "marketCapValue": 5426357200,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Applied Digital Corporation",
+      "ticker": "APLD",
+      "session": "미정",
+      "eps": "($0.44)",
+      "marketCap": "$4,889,600,000",
+      "marketCapValue": 4889600000,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "AZZ Inc.",
+      "ticker": "AZZ",
+      "session": "미정",
+      "eps": "$1.82",
+      "marketCap": "$4,014,140,930",
+      "marketCapValue": 4014140930,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Unifirst Corporation",
+      "ticker": "UNF",
+      "session": "미정",
+      "eps": "$2.28",
+      "marketCap": "$3,633,801,220",
+      "marketCapValue": 3633801220,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Cal-Maine Foods, Inc.",
+      "ticker": "CALM",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$3,105,321,470",
+      "marketCapValue": 3105321470,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Regencell Bioscience Holdings Limited",
+      "ticker": "RGC",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$2,628,187,140",
+      "marketCapValue": 2628187140,
+      "quarter": "Sep/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Apogee Enterprises, Inc.",
+      "ticker": "APOG",
+      "session": "미정",
+      "eps": "$0.81",
+      "marketCap": "$1,013,436,540",
+      "marketCapValue": 1013436540,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Kura Sushi USA, Inc.",
+      "ticker": "KRUS",
+      "session": "미정",
+      "eps": "($0.25)",
+      "marketCap": "$304,936,704",
+      "marketCapValue": 304936704,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Richardson Electronics, Ltd.",
+      "ticker": "RELL",
+      "session": "미정",
+      "eps": "$0.15",
+      "marketCap": "$255,284,912",
+      "marketCapValue": 255284912,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Pure Cycle Corporation",
+      "ticker": "PCYO",
+      "session": "미정",
+      "eps": "—",
+      "marketCap": "$232,128,112",
+      "marketCapValue": 232128112,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Saratoga Investment Corp",
+      "ticker": "SAR",
+      "session": "미정",
+      "eps": "$0.50",
+      "marketCap": "$162,287,024",
+      "marketCapValue": 162287024,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Franklin Covey Company",
+      "ticker": "FC",
+      "session": "미정",
+      "eps": "$0.14",
+      "marketCap": "$138,179,392",
+      "marketCapValue": 138179392,
+      "quarter": "Nov/2026"
+    },
+    {
+      "date": "2027-01-06",
+      "company": "Resources Connection, Inc.",
+      "ticker": "RGP",
+      "session": "미정",
+      "eps": "($0.23)",
+      "marketCap": "$81,548,064",
+      "marketCapValue": 81548064,
+      "quarter": "Nov/2026"
     }
   ]
 }
